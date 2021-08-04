@@ -1,0 +1,51 @@
+# Installing P4Pi
+
+## Preparing the SD Card
+
+### Option 1: Using Raspberry Pi Imager (Recommended)
+1. Download the most recent P4Pi image from [P4Pi Repository]() and extract it. You will need about 5GB of free disk space.
+
+   a. First unzip the image:
+
+      `unzip p4pi-image-<version>.zip`
+
+   b. Untar the unzipped, still compressed image:
+ 
+      `tar xf p4pi-image-<version>.tar.xz`
+
+2. Install and run the Raspberry Pi Imager [available here](https://www.raspberrypi.org/software/) or [here](https://github.com/raspberrypi/rpi-imager/releases).
+4. If you are using a new microSD card:
+
+    a. Under Operating System select Erase 
+
+    b. Under Storage select microSD
+
+    c. Select Write
+
+5. Under Operating System, select _Use custom_, and point to the P4Pi image file
+
+![Select Custom Image](https://github.com/p4lang/p4pi/blob/main/docs/images/image_custom.png)
+
+6. Under Storage select microSD
+
+![Select Storage](https://github.com/p4lang/p4pi/blob/main/docs/images/image_storage.png)
+
+7. Select Write, and write for the process to complete
+
+![Select Write](https://github.com/p4lang/p4pi/blob/main/docs/images/image_write.png)
+
+8. plug the SD card into the Raspberry Pi
+
+### Option 2: Using dd (For experts)
+**Beware: If you choose the wrong device, you might overwrite important parts of your system. Double check it's the correct device!**
+1. Plug an SD card which you would like to entirely overwrite into your SD card reader.
+2. Assuming your SD card reader provides the device /dev/mmcblk0, copy the image onto the SD card. Change the image name (if=<image name>) to the filename of your image.
+
+   `sudo dd if=p4pi-2021-07-22-dfc5edc3-lite.img of=/dev/mmcblk0 bs=64k oflag=dsync status=progress`
+
+3. plug the SD card into the Raspberry Pi.
+
+## Connecting Raspberry Pi
+If you have a brand new Raspberry Pi, follow the setup instructions at the [Raspberry Pi Website](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up/3). 
+
+**Notice: Always install a P4Pi image and not the official Raspberry Pi image.**
