@@ -24,15 +24,15 @@
 
 5. Under Operating System, select _Use custom_, and point to the P4Pi image file
 
-![Select Custom Image](https://github.com/p4lang/p4pi/blob/main/docs/images/image_custom.png)
+![Select Custom Image](https://github.com/p4lang/p4pi/blob/master/docs/images/image_custom.png)
 
 6. Under Storage select microSD
 
-![Select Storage](https://github.com/p4lang/p4pi/blob/main/docs/images/image_storage.png)
+![Select Storage](https://github.com/p4lang/p4pi/blob/master/docs/images/image_storage.png)
 
 7. Select Write, and write for the process to complete
 
-![Select Write](https://github.com/p4lang/p4pi/blob/main/docs/images/image_write.png)
+![Select Write](https://github.com/p4lang/p4pi/blob/master/docs/images/image_write.png)
 
 8. plug the SD card into the Raspberry Pi
 
