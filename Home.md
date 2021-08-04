@@ -1,6 +1,6 @@
 # Welcome to P4Pi!
 
-![P4Pi Logo](https://github.com/p4lang/p4pi/blob/main/docs/images/logo.png)
+![P4Pi Logo](https://github.com/p4lang/p4pi/blob/master/docs/images/logo.png)
 
 * [Introduction to P4Pi](https://github.com/p4lang/p4pi/wiki/Introduction-to-P4Pi)
 
