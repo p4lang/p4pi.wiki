@@ -3,7 +3,7 @@
 ## Preparing the SD Card
 
 ### Option 1: Using Raspberry Pi Imager (Recommended)
-1. Download the most recent P4Pi image from [P4Pi Repository]() and extract it. You will need about 5GB of free disk space.
+1. Download the most recent P4Pi image from [P4Pi Repository](https://github.com/p4lang/p4pi/actions). Choose the most recent workflow run, and download its artifact (bottom of the page). You will need to extract the image, and about 5GB of free disk space:
 
    a. First unzip the image:
 
