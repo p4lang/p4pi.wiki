@@ -4,7 +4,7 @@ A one day virtual hackathon for P4 educators, enthusiasts and newcomers.
 
 # Registration
 
-Registration to the hackathon is included in SIGCOMM'21 (low!) registration fee, and there is an aggressive fee waiver process.
+Registration to the hackathon is included in the SIGCOMM'21 (low!) registration fee, and there is an aggressive fee waiver process.
 
 Please register [here](https://conferences.sigcomm.org/sigcomm/2021/registration.html).
 
@@ -88,4 +88,4 @@ We thank [Network Programming Initiative](https://network-programming.org/) for 
 
 The following have contributed to the organization of this hackathon (in alphabetic order):
 
-David Kis (ELTE), Sandor Laki (ELTE), Radostin Stoyanov (Oxford), Robert Soule (Yale), Noa Zilberman (Oxford)
+David Kis (ELTE), Sandor Laki (ELTE), Radostin Stoyanov (Oxford), Robert Soulé (Yale), Noa Zilberman (Oxford)
