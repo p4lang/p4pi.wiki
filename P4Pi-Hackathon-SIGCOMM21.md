@@ -1,2 +1,91 @@
 # Welcome to the P4Pi Hackathon at SIGCOMM 2021!
 
+A one day virtual hackathon for P4 educators, enthusiasts and newcomers. 
+
+# Registration
+
+Registration to the hackathon is included in SIGCOMM'21 (low!) registration fee, and there is an aggressive fee waiver process.
+
+Please register [here](https://conferences.sigcomm.org/sigcomm/2021/registration.html).
+
+# Time & Location
+
+The P4Pi hackathon will take place virtually on Monday, August 23rd. The hackathon will run from 10am ET / 4pm CET to 5pm ET / 11pm CET.
+
+We will be using Gather.town for the hackathon, and a link to the gather will be updated here closer to the date.
+
+
+# Agenda Overview
+
+| Time  ET/CET       | Session         | 
+|-------------------:|-----------------|
+| 10:00/16:00        | *Introduction*  |
+| 10:15/16:15        | *Projects brainstorming and forming groups*     | 
+| 10:30/16:30        | **Hacking!**    | 
+| 12:30/18:30        | *Status update* | 
+| 13:00/19:00        | *Lunch/Dinner break*       |
+| 13:30/19:30        | **Hacking!**    |               
+| 16:00/22:00        | *Project presentations*    |          
+| 16:45/22:35        | *Closing*       |              
+            
+             
+# Preparing for the Hackathon
+
+## Communication
+
+Information will be sent by email to registered participants, as well as posted here.
+
+The SIGCOMM #sigcomm2021-hackathon-p4pi slack channel will be used before and during the hackathon. Post your questions there!
+
+## Equipment
+
+It is recommended (but not mandatory) to have a P4Pi platform ready for the hackathon. Please refer to our [Required Equipment](https://github.com/p4lang/p4pi/wiki/Required-Equipment) page.
+
+If you don't have a Raspberry Pi platform, we will provide more instructions here soon.
+
+If you have registered before July 30th, and requested a P4Pi platform, your platform has been shipped. 
+
+## P4Pi Image
+
+We strongly recommend preparing a microSD card with the latest P4Pi image prior to the hackathon, as downloading the image and copying it can take significant time.
+
+The latest P4Pi image is available at [https://github.com/p4lang/p4pi/releases](https://github.com/p4lang/p4pi/releases).
+
+# Proposed Projects
+
+If you are participating in the hackathon, you can propose a project:
+
+| Proposer       | Track           | Topic             |
+|---------------:|-----------------|------------------|
+|   (example) P4Pi Team    | Educators       | Networking 101 Class|
+|   (example) P4Pi Team    | Contributors    | P4 Apps on P4Pi  |
+|   (example) P4Pi Team    | Hackers         | Home network monitoring  |
+
+# FAQ
+
+* Q: Can I contribute to more than one track?
+
+  A: Yes, if your project applies to more than one track.
+
+* Q: I don't have a group. Can I still participate?
+
+  A: Yes! we will be forming groups during the hackathon
+
+* Q: I am only starting with P4. Can I still participate?
+
+  A: Yes! beyond the tutorials mentioned above, we will have mentors that will help during the hackathon. The best way to learn P4 is through hands-on experience.
+
+* Q: Is P4Pi just for teaching P4 or networking at large?
+
+  A: We envision P4Pi as a platform for teaching networking at large. As P4Pi is still a puppy, the examples are focused on P4.
+  
+
+# Supporters
+
+We thank [Network Programming Initiative](https://network-programming.org/) for their generous support of the hackathon.
+
+# Organizers 
+
+The following have contributed to the organization of this hackathon (in alphabetic order):
+
+David Kis (ELTE), Sandor Laki (ELTE), Radostin Stoyanov (Oxford), Robert Soule (Yale), Noa Zilberman (Oxford)
