@@ -51,7 +51,19 @@ We strongly recommend preparing a microSD card with the latest P4Pi image prior 
 
 The latest P4Pi image is available at [https://github.com/p4lang/p4pi/releases](https://github.com/p4lang/p4pi/releases).
 
-# Proposed Projects
+# Tracks and Projects
+
+## Tracks
+
+As P4Pi is useful to different groups of users, there will be 3 project tracks:
+
+* Educators - for participants who aim to use P4PI in their classroom and that will use the hackathon to practice using the platform and develop additional contents.
+* Contributors - for participants with previous knowledge in P4 who want to port their code to P4PI or to develop better tools, more applications or other target specific projects.
+* Hackers - for participants with expert knowledge in P4 who wish to use the platform for research and development purposes, explore new use cases and come up with cool ideas.
+
+A group can work on a project that applies to more than one track.
+
+## Proposed Projects
 
 If you are participating in the hackathon, you can propose a project:
 
@@ -88,4 +100,4 @@ We thank [Network Programming Initiative](https://network-programming.org/) for 
 
 The following have contributed to the organization of this hackathon (in alphabetic order):
 
-David Kis (ELTE), Sandor Laki (ELTE), Radostin Stoyanov (Oxford), Robert Soulé (Yale), Noa Zilberman (Oxford)
+David Kis (ELTE), Sandor Laki (ELTE), Radostin Stoyanov (Oxford), Robert Soulé (Yale), Peter Voros (ELTE), Noa Zilberman (Oxford)
