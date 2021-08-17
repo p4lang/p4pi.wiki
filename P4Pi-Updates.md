@@ -6,7 +6,7 @@ To update packages used by P4Pi run:
 
 `sudo apt-get install -y p4lang-pi p4lang-p4c p4lang-bmv2`
 
-Note that p4lang-pi is not P4Pi, but the p4 runtime server.
+Note that p4lang-pi is not P4Pi, but the [p4 runtime server](https://github.com/p4lang/pi).
 
 T4P4s is currently part of the image, and can be updated from the github repo. 
 We plan to turn it into a package that will be updated with other packages.
