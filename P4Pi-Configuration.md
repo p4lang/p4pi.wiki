@@ -12,7 +12,7 @@ It is possible to configure P4Pi using either ssh or its web interface.
 
 ## P4Pi Web Interface
 
-To connect to P4Pi's web interface, use your browser to access the url `http://192.168.0.1`
+To connect to P4Pi's web interface, use your browser to access the url `http://192.168.4.1`
 
 The web interface allows to upload a P4 program, and to compile and run it. 
 
