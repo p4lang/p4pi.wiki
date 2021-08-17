@@ -26,5 +26,9 @@ The default user is `pi`.
 
 The initial password is `raspberry`. **You should change the password after the first login, using the `passwd` command.**
 
+```console
+ssh pi@192.168.4.1
+```
+
 Running a P4 program through ssh isn't trivial at the moment. More details to be added.
 
