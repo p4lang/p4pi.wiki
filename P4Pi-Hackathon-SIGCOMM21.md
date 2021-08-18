@@ -81,10 +81,17 @@ A group can work on a project that applies to more than one track.
 If you are participating in the hackathon, you can propose a project:
 
 | Proposer       | Track           | Topic             |
-|---------------:|-----------------|------------------|
-|   (example) P4Pi Team    | Educators       | Networking 101 Class|
-|   (example) P4Pi Team    | Contributors    | P4 Apps on P4Pi  |
-|   (example) P4Pi Team    | Hackers         | Home network monitoring  |
+|----------------|-----------------|------------------|
+| Theo Jepsen              | Hackers         | IP scrambling            |
+| Peter Voros              | Contributors / Hackers | Advanced firewall |
+| Radostin Stoyanov        | Contributors    | Multicast support        |
+| Radostin Stoyanov        | Hackers         | Learning tags for classification |
+| Radostin Stoyanov        | Contributors / Educators | Web interface improvements |
+| Radostin Stoyanov        | Contributors    | PSA support enhancements |
+| Noa Zilberman            | Contributors    | Porting P4 examples to P4Pi |
+| Noa Zilberman            | Educators       | Teaching enhancements    |
+| Sandor Laki              | Contributors    | T4P4S Enhancements       |
+| Sandor Laki              | Contributors    | eBPF on P4Pi             |
 
 # FAQ
 
