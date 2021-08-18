@@ -92,6 +92,7 @@ If you are participating in the hackathon, you can propose a project:
 | Noa Zilberman            | Educators       | Teaching enhancements    |
 | Sandor Laki              | Contributors    | T4P4S Enhancements       |
 | Sandor Laki              | Contributors    | eBPF on P4Pi             |
+| Sahil Gupta              | Hackers         | TCP state machine in the data plane       |
 
 # FAQ
 
