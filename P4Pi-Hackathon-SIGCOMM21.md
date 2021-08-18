@@ -49,7 +49,7 @@ If you have registered before July 30th, and requested a P4Pi platform, your pla
 
 We strongly recommend preparing a microSD card with the latest P4Pi image prior to the hackathon, as downloading the image and copying it can take significant time.
 
-The latest P4Pi image is available at [https://github.com/p4lang/p4pi/releases](https://github.com/p4lang/p4pi/releases).
+To do so, follow the instructions on the [Installing P4Pi](https://github.com/p4lang/p4pi/wiki/Installing-P4Pi) page. 
 
 ## Learning P4
 
