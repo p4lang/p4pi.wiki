@@ -51,6 +51,19 @@ We strongly recommend preparing a microSD card with the latest P4Pi image prior 
 
 The latest P4Pi image is available at [https://github.com/p4lang/p4pi/releases](https://github.com/p4lang/p4pi/releases).
 
+## Learning P4
+
+If you are new to P4, we strongly recommend the [P4 Learn page](https://p4.org/learn/).
+
+The following four short videos by Stephen Ibanez are also recommended:
+
+* [Part 1 - Introduction to Data Plane Programming](https://www.youtube.com/watch?v=4w-jEr99pBE)
+* [Part 2 - Basics Part I](https://www.youtube.com/watch?v=cvDtVobw9wE)
+* [Part 3 - Basics Part II](https://www.youtube.com/watch?v=6LXtneLfAPI)
+* [Part 4 - Basic Tunneling Application](https://www.youtube.com/watch?v=KlEi87XYMBE)
+
+In addition, it is helpful to go through the [tutorial exercises on Github](https://github.com/p4lang/tutorials).
+
 # Tracks and Projects
 
 ## Tracks
