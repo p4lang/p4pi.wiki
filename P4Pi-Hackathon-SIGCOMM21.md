@@ -35,13 +35,13 @@ We will be using Gather.town for the hackathon [at this link](https://gather.tow
 
 Information will be sent by email to registered participants, as well as posted here.
 
-The SIGCOMM #sigcomm2021-hackathon-p4pi slack channel will be used before and during the hackathon. Post your questions there!
+The [SIGCOMM #sigcomm2021-hackathon-p4pi Slack channel](https://app.slack.com/client/T0107RGGMU6/C027L6TRAJH) will be used before and during the hackathon. Post your questions there!
 
 ## Equipment
 
 It is recommended (but not mandatory) to have a P4Pi platform ready for the hackathon. Please refer to our [Required Equipment](https://github.com/p4lang/p4pi/wiki/Required-Equipment) page.
 
-If you don't have a Raspberry Pi platform, we will provide more instructions here soon.
+If you don't have a Raspberry Pi platform, you can use a VM instead. The instructions are [here](https://github.com/p4lang/p4pi/tree/master/vm).
 
 If you have registered before July 30th, and requested a P4Pi platform, your platform has been shipped. 
 
@@ -63,6 +63,10 @@ The following four short videos by Stephen Ibanez are also recommended:
 * [Part 4 - Basic Tunneling Application](https://www.youtube.com/watch?v=KlEi87XYMBE)
 
 In addition, it is helpful to go through the [tutorial exercises on Github](https://github.com/p4lang/tutorials).
+
+## Getting started with P4Pi
+
+The [P4Pi videos playlist](https://www.youtube.com/watch?v=UdQh38SCBKA&list=PLf7HGRMAlJBw2uudODtQT2B7JRcNgm-vV&ab_channel=P4LanguageConsortium) provides an introduction to P4Pi, and shows how to use it.
 
 # Tracks and Projects
 
