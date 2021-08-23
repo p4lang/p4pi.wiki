@@ -95,7 +95,8 @@ If you are participating in the hackathon, you can propose a project:
 | Noa Zilberman            | Contributors    | Porting P4 examples to P4Pi |
 | Noa Zilberman            | Educators       | Teaching enhancements    |
 | Sandor Laki              | Contributors    | T4P4S Enhancements       |
-| Sandor Laki              | Contributors    | eBPF on P4Pi             |
+| Sandor Laki              | Contributors / Hackers | Another P4 backend on P4Pi: eBPF or BMv2      |
+| Sandor Laki              | Contributors / Hackers | T4P4S with other DPDK PMDs         |
 | Sahil Gupta              | Hackers         | TCP state machine in the data plane       |
 
 # FAQ
