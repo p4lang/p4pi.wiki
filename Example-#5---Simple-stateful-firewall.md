@@ -1,4 +1,4 @@
-# Examlpe #5 - Simple stateful firewall
+# Example #5 - Simple stateful firewall
 
 This example shows how P4Pi can be used as a simple stateful firewall, that classifies the TCP flows. By their origin, they can either be internal or external. Every connection that started from the internal network (the TCP SYN packet comes from an internal port) should be allowed, while other external connection requests should be blocked. If a connection establishes, bidirectional communication is allowed between the initial source and destination IP addresses and TCP ports.
 
