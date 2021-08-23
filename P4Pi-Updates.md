@@ -4,7 +4,7 @@ To update packages used by P4Pi run:
 
 ```console
 sudo apt-get update
-sudo apt-get install -y p4lang-pi p4lang-p4c p4lang-bmv2
+sudo apt-get install -y p4lang-pi p4lang-p4c p4lang-bmv2 p4pi-web
 ```
 
 Note that p4lang-pi is not P4Pi, but the [p4 runtime server](https://github.com/p4lang/pi).
@@ -20,4 +20,3 @@ git pull
 We plan to turn it into a package that will be updated with other packages and simplify the installation process.
  
 Teaching materials will be included in the image, and updates will be by pulling from P4Pi repository.
-
