@@ -47,7 +47,31 @@ To run a P4 program with T4P4S, you first need to add you P4 file in the `/root/
 Then you need to add a line in the `/root/t4p4s/examples.cfg` configuration file.
 
 ```
-l2switch                            arch=dpdk hugepages=1024 model=v1model smem vethmode pieal piports
+l2switch    arch=dpdk hugepages=1024 model=v1model smem vethmode pieal piports
 ```
 
 By default, all T4P4S example programs use the [EAL options](https://doc.dpdk.org/guides/linux_gsg/linux_eal_parameters.html) specified with `pieal` and `piports`. You can edit these options in `/root/t4p4s/opts_dpdk.cfg`.
+
+## Access Point
+
+The access point configuration can be updated via ssh by editing `/etc/hostapd/hostapd.conf` and restarting the hostapd service.
+
+```bash
+systemctl restart hostapd.service
+```
+
+## DHCP
+
+P4Pi runs a DHCP daemon (dnsmasq) to assign IP addresses to devices connected through WiFi.
+
+By default, P4Pi has the following configuration stored in `/etc/dnsmasq.d/p4pi.conf`.
+
+```
+resolv-file=/etc/resolv.conf
+interface=br0
+dhcp-range=set:br0,192.168.4.2,192.168.4.20,255.255.255.0,24h
+dhcp-lease-max=160
+domain=p4pi
+address=/gw.p4pi/192.168.4.1
+server=1.1.1.1
+```
