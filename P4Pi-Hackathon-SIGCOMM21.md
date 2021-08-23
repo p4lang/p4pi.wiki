@@ -66,7 +66,7 @@ In addition, it is helpful to go through the [tutorial exercises on Github](http
 
 ## Getting started with P4Pi
 
-The [P4Pi videos playlist](https://www.youtube.com/watch?v=UdQh38SCBKA&list=PLf7HGRMAlJBw2uudODtQT2B7JRcNgm-vV&ab_channel=P4LanguageConsortium) provides an introduction to P4Pi, and shows how to use it.
+The [P4Pi videos playlist](https://youtube.com/playlist?list=PLf7HGRMAlJBw2uudODtQT2B7JRcNgm-vV) provides an introduction to P4Pi, and shows how to use it.
 
 # Tracks and Projects
 
