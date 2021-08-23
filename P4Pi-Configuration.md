@@ -38,5 +38,16 @@ echo l2switch > /root/t4p4s-switch
 systemctl restart t4p4s.service
 ```
 
-Where `l2switch` is name of the P4 example. The T4P4S systemd service would read the name of the example from `/root/t4p4s-switch`, then it would compile and run it.
- 
+Where `l2switch` is name of the P4 example. The T4P4S systemd service runs the `t4p4s-start` command. This command reads the name of the T4P4S example from `/root/t4p4s-switch`, then it would compile and run it.
+
+### Custom P4 Program
+
+To run a P4 program with T4P4S, you first need to add you P4 file in the `/root/t4p4s/examples` folder.
+
+Then you need to add a line in the `/root/t4p4s/examples.cfg` configuration file.
+
+```
+l2switch                            arch=dpdk hugepages=1024 model=v1model smem vethmode pieal piports
+```
+
+By default, all T4P4S example programs use the [EAL options](https://doc.dpdk.org/guides/linux_gsg/linux_eal_parameters.html) specified with `pieal` and `piports`. You can edit these options in `/root/t4p4s/opts_dpdk.cfg`.
