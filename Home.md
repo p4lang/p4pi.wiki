@@ -17,3 +17,7 @@
     * [Calculator](https://github.com/p4lang/p4pi/wiki/Example-%233---Calculator)
     * [Traffic filter](https://github.com/p4lang/p4pi/wiki/Example-%234---Traffic-filter)
     * [Simple stateful firewall](https://github.com/p4lang/p4pi/wiki/Example-%235---Simple-stateful-firewall)
+
+* [Creating a new P4 project on P4Pi](https://github.com/p4lang/p4pi/wiki/Creating-a-new-P4-project-on-P4Pi)
+    * [Running T4P4S with verbose output](https://github.com/p4lang/p4pi/wiki/Creating-a-new-P4-project-on-P4Pi#manual-execution-of-your-program-with-verbose-output)
+    * [Debugging T4P4S switch with gdb](https://github.com/p4lang/p4pi/wiki/Creating-a-new-P4-project-on-P4Pi#debugging-p4-switch-program-with-gdb)
