@@ -30,5 +30,13 @@ The initial password is `raspberry`. **You should change the password after the 
 ssh pi@192.168.4.1
 ```
 
-Running a P4 program through ssh isn't trivial at the moment. More details to be added.
+P4Pi includes a number of P4 examples out-of-the-box stored in the `/root/t4p4s/examples` folder. You can run an existing P4 example program through ssh as follows:
 
+```console
+sudo -i
+echo l2switch > /root/t4p4s-switch
+systemctl restart t4p4s.service
+```
+
+The T4P4S systemd service would read the name of the example from `/root/t4p4s-switch`, then it would compile and run it.
+ 
