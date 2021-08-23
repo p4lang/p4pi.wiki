@@ -10,3 +10,10 @@
     * [Configuration](https://github.com/p4lang/p4pi/wiki/P4Pi-Configuration)
     * [Updates](https://github.com/p4lang/p4pi/wiki/P4Pi-Updates)
     * [Available Resources](https://github.com/p4lang/p4pi/wiki/Available-Resources)
+
+* [Running P4 examples on P4Pi](https://github.com/p4lang/p4pi/wiki/Running-P4-examples-on-P4Pi)
+    * [Simple L2 Switch](https://github.com/p4lang/p4pi/wiki/Example-%231---Simple-L2-switch-(default-program))
+    * [ARP and ICMP responder](https://github.com/p4lang/p4pi/wiki/Example-%232---ARP-and-ICMP-responder)
+    * [Calculator](https://github.com/p4lang/p4pi/wiki/Example-%233---Calculator)
+    * [Traffic filter](https://github.com/p4lang/p4pi/wiki/Example-%234---Traffic-filter)
+    * [Simple stateful firewall](https://github.com/p4lang/p4pi/wiki/Example-%235---Simple-stateful-firewall)
