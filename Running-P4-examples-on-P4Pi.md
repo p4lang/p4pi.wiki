@@ -15,7 +15,7 @@ P4 source code: [l2switch.p4](https://github.com/p4lang/p4pi/blob/master/docs/ex
 
 The following figure depicts the setup used in this example:
 
-![Default settings of P4Pi](https://github.com/p4lang/p4pi/blob/master/docs/images/l2switch_setupA.png")
+![Default settings of P4Pi](https://github.com/p4lang/p4pi/blob/master/docs/images/l2switch_setupA.png)
 
 P4Pi runs a DHCP daemon (dnsmasq) to assign IP addresses to devices connected through WiFi. The generated T4P4S switch interconnects the wireless interface wlan0 and the linux bridge br1. However, the 1GE Ethernet port eth0 is not used in this example. The default management IP address is assigned to br0. Through this IP address the P4Pi node is accessible (e.g., via the web interface or SSH).
 
