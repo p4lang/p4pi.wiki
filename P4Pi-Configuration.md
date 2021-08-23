@@ -38,5 +38,5 @@ echo l2switch > /root/t4p4s-switch
 systemctl restart t4p4s.service
 ```
 
-The T4P4S systemd service would read the name of the example from `/root/t4p4s-switch`, then it would compile and run it.
+Where `l2switch` is name of the P4 example. The T4P4S systemd service would read the name of the example from `/root/t4p4s-switch`, then it would compile and run it.
  
