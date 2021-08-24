@@ -12,7 +12,7 @@ Please register [here](https://conferences.sigcomm.org/sigcomm/2021/registration
 
 The P4Pi hackathon will take place virtually on Monday, August 23rd. The hackathon will run from 10am ET / 4pm CET to 5pm ET / 11pm CET.
 
-We will be using Gather.town for the hackathon [at this link](https://gather.town/app/wryIskQfd9jjSnLz/Sigcomm2021). The hackathon room is located at the top of the screen.
+We will be using Gather.town for the hackathon. The hackathon room is located at the top of the screen.
 
 
 # Agenda Overview
