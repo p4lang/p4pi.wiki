@@ -13,11 +13,11 @@ You will need to extract the image, and about 5GB of free disk space:
 
    a. First unzip the image:
 
-      `unzip p4pi-image-<version>.zip`
+      unzip p4pi-image-<version>.zip
 
    b. Untar the unzipped, still compressed image (this stage may not be required in some releases):
  
-      `tar xf p4pi-image-<version>.tar.xz`
+      tar xf p4pi-image-<version>.tar.xz
 
 2. Install and run the Raspberry Pi Imager [available here](https://www.raspberrypi.org/software/) or [here](https://github.com/raspberrypi/rpi-imager/releases).
 4. If you are using a new microSD card:
