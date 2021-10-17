@@ -60,6 +60,27 @@ The access point configuration can be updated via ssh by editing `/etc/hostapd/h
 systemctl restart hostapd.service
 ```
 
+## Direct Ethernet connection
+
+1. Connect your Raspberry Pi to a PC with Ethernet.
+2. On Linux, select the "Shared to other computers" option
+
+<p align="center">
+  <img alt="Screenshot" width="512px" src="https://user-images.githubusercontent.com/9142901/137638280-5d8e89d5-a9ff-4cc5-bea0-b25702ebad38.png">
+</p>
+
+3. On your PC you can find the IP address associated to the Raspberry Pi using `arp-scan`
+
+```console
+sudo arp-scan -l -I <Ethernet interface>
+```
+
+4. You can connect to the Raspberry Pi ssh as follows:
+
+```console
+ssh pi@<IP address>
+```
+
 ## DHCP
 
 P4Pi runs a DHCP daemon (dnsmasq) to assign IP addresses to devices connected through WiFi.
