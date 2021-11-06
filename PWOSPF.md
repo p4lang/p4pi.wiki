@@ -2,7 +2,7 @@
 
 ## Protocol Overview
 
-PWOSPF is a greatly simplified link state routing protocol based on OSPFv2 ([rfc 1247](https://datatracker.ietf.org/doc/html/rfc1247)). Like OSPFv2, routers participating in a PWOSPF topology periodically broadcast HELLO packets to discover and maintain a list of neighbors. Whenever a change in a link status is detected (for example the addition or deletion of a router to the topology) or a timeout occurs, each router floods its view of the network throughout the topology so that each router has a complete database of the network connectivity. Djikstra's algorithm is used by each router independently to determine the next hop in the forwarding table to all advertised routes.
+PWOSPF is a greatly simplified link state routing protocol based on OSPFv2 ([RFC 1247](https://datatracker.ietf.org/doc/html/rfc1247)). Like OSPFv2, routers participating in a PWOSPF topology periodically broadcast HELLO packets to discover and maintain a list of neighbors. Whenever a change in a link status is detected (for example the addition or deletion of a router to the topology) or a timeout occurs, each router floods its view of the network throughout the topology so that each router has a complete database of the network connectivity. Djikstra's algorithm is used by each router independently to determine the next hop in the forwarding table to all advertised routes.
 
 ## Data Structures
 
