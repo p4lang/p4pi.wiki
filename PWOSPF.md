@@ -279,3 +279,8 @@ Assuming FW is not participating in the PWOSPF area.
    - Subnet 192.168.128.8
    - Mask  255.255.255.254
    - RID  0.0.0.0 (no attached PWOSPF router)
+
+---
+This is based on the Stanford University CS344 class, Pee-Wee OSPF protocol details, originally at http://yuba.stanford.edu/cs344/pwospf/.
+
+Also available at https://www.cl.cam.ac.uk/teaching/1011/P33/documentation/pwospf
