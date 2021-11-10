@@ -4,7 +4,7 @@ This example shows how P4Pi can be used as a simple stateful firewall, that clas
 
 To this end, the example requires only one table, which we call check_ports. Check_ports table is responsible for deciding which ports to identify as internal and which ones are external.
 
-The source code of the example is available under [P4Pi examples](https://github.com/p4lang/p4pi/blob/master/docs/examples/stateful-firewall/stateful-firewall.p4).
+The source code of the example is available under [P4Pi examples](https://github.com/p4lang/p4pi/blob/master/docs/examples/t4p4s/stateful-firewall/stateful-firewall.p4).
 
 ## How it works
 
@@ -19,7 +19,7 @@ The following figure illustrates the setup of a P4Pi node:
 
 ![Default settings of P4Pi](https://github.com/p4lang/p4pi/blob/master/docs/images/l2switch_setupA.png)
 
-For more detailed information check the [Simple L2 Switch example](https://github.com/p4lang/p4pi/blob/master/docs/examples/l2switch/README.md)
+For more detailed information check the [Simple L2 Switch example](https://github.com/p4lang/p4pi/blob/master/docs/examples/t4p4s/l2switch/README.md)
 
 ### Step 1 - Connecting to P4Pi Access Point
 
