@@ -1,7 +1,7 @@
 # Introduction
 
 In this Wiki page, we briefly introduce five different example P4 programs and show how to execute and test them on your P4Pi node.
-The P4 codes and the helper scripts are available in [the examples folder of P4Pi's GitHub repository](https://github.com/p4lang/p4pi/tree/master/docs/examples).
+The P4 codes and the helper scripts are available in [the examples folder of P4Pi's GitHub repository](https://github.com/p4lang/p4pi/tree/master/examples).
 
 ## List of examples
 
