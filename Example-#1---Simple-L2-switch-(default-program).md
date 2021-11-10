@@ -4,7 +4,7 @@ This example describes the default P4 program running on P4Pi with T4P4S. It imp
 
 To this end, it consists of two tables: `smac` and `dmac`. Table `smac` stores the source MAC addresses learned by the switch and sends digest messages to the control plane for each unseen source MAC. Table `dmac` is used for forwarding Ethernet frames toward the proper direction (egress port) or applies broadcasting (Note: broadcasting in T4P4S is implemented by setting the egress port to 100). As an extension, packet dropping is also allowed in both tables, so that MAC-based filtering would also be possible.
 
-P4 source code: [l2switch.p4](https://github.com/p4lang/p4pi/blob/master/docs/examples/t4p4s/l2switch/l2switch.p4).
+P4 source code: [l2switch.p4](https://github.com/p4lang/p4pi/blob/master/examples/t4p4s/l2switch/l2switch.p4).
 
 ## Testing with WiFi access only
 
