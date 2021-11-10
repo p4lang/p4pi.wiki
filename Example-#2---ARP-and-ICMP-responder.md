@@ -2,7 +2,7 @@
 
 In this example, we use the P4Pi setup as depicted in the following figure:
 
-![P4Pi Setup](https://github.com/p4lang/p4pi/blob/master/docs/images/l2switch_setupA.png">
+![P4Pi Setup](https://github.com/p4lang/p4pi/blob/master/docs/images/l2switch_setupA.png)
 
 The P4 program can parse Ethernet, ARP, IPv4 and ICMP (Echo-request) headers. The pipeline consists of two tables implementing the ARP responder and ICMP Echo responder functions.
 
