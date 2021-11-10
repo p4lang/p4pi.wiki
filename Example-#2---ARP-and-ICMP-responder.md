@@ -10,7 +10,7 @@ The first function is implemented by table `arp_exact` that applies an exact mat
 
 The second function is implemented by table `icmp_responder` that consists of a compound key: destination MAC address of the Ethernet header with exact match-kind and the destination IP address with LPM match-kind. Note that an ICMP responder could work with a simple exact matching table on the destination IP address. We added the compound key as a demonstrating example. In case of a match, table `icmp_responder` applies action `icmp_reply` that transforms the incoming packet into an ICMP Echo Reply and swaps both IP addresses in the IP header and MAC addresses in the Ethernet header. Since we swap the source and destination IP addresses, IP checksum needs to be recalculated. However, ICMP header also carries a checksum field that needs to be recomputed whenever the header content is changed. Note that the ICMP header contains a varbit field called padding since the payload bytes are also needed to compute the ICMP checksum. If the payload is longer that the length of this field needs to be extended. The default action of table `icmp_responder` simply drops packets.
 
-The source code of the example is available under [the examples folder of P4Pi's GitHub repository](https://github.com/p4lang/p4pi/blob/master/docs/examples/t4p4s/arp_icmp/arp_icmp.p4).
+The source code of the example is available under [the examples folder of P4Pi's GitHub repository](https://github.com/p4lang/p4pi/blob/master/examples/t4p4s/arp_icmp/arp_icmp.p4).
 
 ### Step 1 - Connecting to P4Pi
 
