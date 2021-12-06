@@ -8,7 +8,7 @@
     * [P4 Targets](https://github.com/p4lang/p4pi/wiki/P4-Targets)
     * [Available Resources](https://github.com/p4lang/p4pi/wiki/Available-Resources)
 * [Building an Internet Router](https://github.com/p4lang/p4pi/wiki/Building-an-Internet-Router-with-P4Pi)
-* [Pee-Wee OSPF (PWOSPF) Protocol Details](https://github.com/p4lang/p4pi/wiki/PWOSPF)
+    * [Pee-Wee OSPF (PWOSPF) Protocol Details](https://github.com/p4lang/p4pi/wiki/PWOSPF)
 * [Running P4 examples on P4Pi](https://github.com/p4lang/p4pi/wiki/Running-P4-examples-on-P4Pi)
     * [Simple L2 Switch](https://github.com/p4lang/p4pi/wiki/Example-%231---Simple-L2-switch-(default-program))
     * [ARP and ICMP responder](https://github.com/p4lang/p4pi/wiki/Example-%232---ARP-and-ICMP-responder)
