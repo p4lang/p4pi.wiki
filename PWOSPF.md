@@ -32,7 +32,7 @@ An interface within a PWOSPF router is defined by the following values:
 
 ## PWOSPF Hello Protocol
 
-To discover and maintain the state of available links, a router participating in a PWOSPF topology periodically listens for and broadcasts HELLO packets. HELLO packets are broadcasted every _HelloInt_ seconds with a destination address of _ALLSPFRouters_ that is defined as "224.0.0.5" (0xe0000005). This implies that all participating routers must be configured to receive and process packets sent to ALLSPFRouters.
+To discover and maintain the state of available links, a router participating in a PWOSPF topology periodically listens for and broadcasts HELLO packets. HELLO packets are broadcasted every _HelloInt_ seconds with a destination address of _ALLSPFRouters_ that is defined as "224.0.0.5" (`0xe0000005`). This implies that all participating routers must be configured to receive and process packets sent to ALLSPFRouters.
 
 On receipt of a HELLO packet a router may do one of three things.
 
@@ -90,7 +90,7 @@ All received packets with new sequence numbers are flooded to all neighbors but 
 
 ## PWOSPF IP Packets
 
-PWOSPF are expected to be encapsulated IPv4 packets with IP protocol number 89 (the same as OSPFv2). OSPF HELLO packets are sent to destination IP address ALLSPFRouters which is defined as "224.0.0.5" (0xe0000005). All LSU packets are sent point to point using the IP address of the neighboring interface as the destination.
+PWOSPF are expected to be encapsulated IPv4 packets with IP protocol number 89 (the same as OSPFv2). OSPF HELLO packets are sent to destination IP address ALLSPFRouters which is defined as "224.0.0.5" (`0xe0000005`). All LSU packets are sent point to point using the IP address of the neighboring interface as the destination.
 
 ## PWOSPF Packet Header Format
 
@@ -174,7 +174,7 @@ All routers connected to a common network must agree on certain parameters (netw
 ```
 
 ### Network mask
-The network mask associated with this interface. For example, if the interface is to a class B network whose third byte is used for subnetting, the network mask is 0xffffff00.
+The network mask associated with this interface. For example, if the interface is to a class B network whose third byte is used for subnetting, the network mask is `0xffffff00`.
 
 ### HelloInt
 The number of seconds between this router's Hello packets.
