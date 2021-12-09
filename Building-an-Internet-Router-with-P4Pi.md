@@ -1,3 +1,11 @@
+# Getting Started
+
+1. To learn more about how to run P4 and P4Runtime please follow the [P4 tutorials](https://github.com/p4lang/tutorials).
+
+2. To install and configure P4Pi please follow the step-by-step instructions on the [Getting Started](https://github.com/p4lang/p4pi/wiki/Getting-Started) page.
+
+3. This page contains the protocol details for [PWOSPF](https://github.com/p4lang/p4pi/wiki/PWOSPF).
+
 # Overview
 
 Like previous versions of the Build an Internet Router project, the P4Pi-based version is designed as a semester-long project.
@@ -270,6 +278,7 @@ bind_layers(PWOSPF, LSU, type=LSU_TYPE)
 
 </p>
 </details>  
+
 
 
 # Interoperability
