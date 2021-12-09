@@ -4,7 +4,7 @@
 
 2. To install and configure P4Pi please follow the step-by-step instructions on the [Getting Started](https://github.com/p4lang/p4pi/wiki/Getting-Started) page.
 
-3. This page contains the protocol details for [PWOSPF](https://github.com/p4lang/p4pi/wiki/PWOSPF).
+3. The [PWOSPF](https://github.com/p4lang/p4pi/wiki/PWOSPF) page contains a detailed description of the routing protocol.
 
 # Overview
 
