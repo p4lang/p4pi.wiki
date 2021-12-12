@@ -1,294 +1,126 @@
-# Getting Started
+# Introduction
 
-1. To learn more about how to run P4 and P4Runtime please follow the [P4 tutorials](https://github.com/p4lang/tutorials).
+This page describes _Building an Internet Router with  P4Pi_, which is a semester-long, hands-on exercise.
 
-2. To install and configure P4Pi please follow the step-by-step instructions on the [Getting Started](https://github.com/p4lang/p4pi/wiki/Getting-Started) page.
-
-3. The [PWOSPF](https://github.com/p4lang/p4pi/wiki/PWOSPF) page contains a detailed description of the routing protocol.
+This page is still being updated, and we appreciate contributions by the community.
 
 # Overview
 
-Like previous versions of the Build an Internet Router project, the P4Pi-based version is designed as a semester-long project.
-Students are required to design the data plane in P4, and the control plane in Python, including support for [PWOSPF](https://github.com/p4lang/p4pi/wiki/PWOSPF). The students' projects must pass interoperability tests, which involves connecting the routers designed by different teams. The students receive starter code with a minimal P4 program for the data plane, and a minimal Python program for the control plane.
+In the Build an Internet Router project, students are required to develop a Router, implementing both the control plane and the data plane.
+The data plane is written in P4, and the control plane in Python. Students receive a starter code with a minimal P4 program for the data plane, and a minimal Python program for the control plane.
 
-<details>
-<summary>P4 Stater Code</summary>
-<p>
+An important part of the project is its testing and evaluation. Students can test their design as stand alone (using P4Pi and 1-2 laptops) and running interoperability test, connecting to routers designed by their colleagues. 
 
-```p4
-/* -*- P4_16 -*- */
-#include <core.p4>
-#include <v1model.p4>
+# Before you start
 
-typedef bit<9>  port_t;
-typedef bit<48> macAddr_t;
-typedef bit<32> ip4Addr_t;
-typedef bit<128> ip6Addr_t;
-typedef bit<16> mcastGrp_t;
+1. Students are expected to know P4 and Python. To learn more about how to run P4 and P4Runtime you can follow the [P4 tutorials](https://github.com/p4lang/tutorials).
 
-const macAddr_t BROADCAST_ADDR  = 0xffffffffffff;
-const mcastGrp_t BROADCAST_MGID = 0x0001;
+2. You will need a working P4Pi platform for every student / team. Step-by-step instructions are provided on the [Getting Started](https://github.com/p4lang/p4pi/wiki/Getting-Started) page. We recommend to always use the latest P4Pi release.
 
-const ip4Addr_t ALLSPFROUTERS_ADDR = 0xe0000005;
+# Data plane development
 
-const port_t CPU_PORT           = 0x1;
+[Data plane development starter code is available in the P4Pi repository.](https://github.com/p4lang/p4pi/tree/master/exercises/internet-router/data-plane)
 
-const bit<16> ARP_OP_REQ        = 0x0001;
-const bit<16> ARP_OP_REPLY      = 0x0002;
+1. The P4Pi-based router is implemented using simple_switch_grpc, and can run over bmv2. It is possible to first develop and test it in an emulation environment (e.g., Mininet). 
 
-const bit<16> TYPE_IPV4         = 0x0800;
-const bit<16> TYPE_IPV6         = 0x86dd;
-const bit<16> TYPE_ARP          = 0x0806;
-const bit<16> TYPE_CPU_METADATA = 0x080a;
+2. The logic needs to be implemented in the ingress pipeline of the data plane.
 
-// standard Ethernet header
-header ethernet_t {
-    macAddr_t dstAddr;
-    macAddr_t srcAddr;
-    bit<16>   etherType;
-}
+3. The implementation must support multiple protocols:
+   - Ethernet
+   - ARP
+   - IP (lecturer choice between IPv4, IPv6 or both)
+   - ICMP (lecturer choice if to support in the data plane or just the control plane)
 
-//Header for information sent to the CPU
-header cpu_metadata_t {
- // TODO: Construct the header with the information to send to the CPU
- // This header should be added to all packets sent to the control plane
-}
+4. All incoming ARP packets need to be sent to the CPU port, and all packets arriving
+from the CPU with a valid destination port need to be sent to the designated destination port. 
 
-// TODO: define all other headers required by the router.
+5. TTL of IP packets needs to be decremented and packets should be dropped if TTL=0. 
 
-struct headers {
-    ethernet_t        ethernet;
-    cpu_metadata_t    cpu_metadata;
-    // TODO: add all other supported headers
-}
+6. Packets with Local IP addresses  should be forwarded to the CPU.
 
-struct metadata { }
+7. For outgoing packets, the next hop MAC address should be updated in the Ethernet header.
 
-parser MyParser(packet_in packet,
-                out headers hdr,
-                inout metadata meta,
-                inout standard_metadata_t standard_metadata) {
-    state start {
-        transition parse_ethernet;
-    }
+8. A header with metadata should be appended to packets sent to the CPU. Incoming packets from the CPU need to be decapsulated, and
+information from the header should be saved to the metadata bus. 
 
-    state parse_ethernet {
-        packet.extract(hdr.ethernet);
-        // TODO: Parse all the headers supported by the project
-        transition accept;
-        }
-    }
-}
+9. It is recommended to included several counters in the design (e.g., number of incoming packets), to assist with debug.
 
-control MyVerifyChecksum(inout headers hdr, inout metadata meta) {
-    apply {
-         // TODO: verify checksum 
-    }
-}
+# Control plane development
 
-control MyIngress(inout headers hdr,
-                  inout metadata meta,
-                  inout standard_metadata_t standard_metadata) {
+[Control plane development starter code is available in the P4Pi repository.](https://github.com/p4lang/p4pi/tree/master/exercises/internet-router/control-plane)
 
-    action set_egr(port_t port) {
-        standard_metadata.egress_spec = port;
-    }
-    
-   action drop() {
-        mark_to_drop(standard_metadata);
-    }
+All the routing functionality needs to be implemented in the control plane. The
+control plane needs to be implemented in Python using P4Runtime API and Scapy. 
+Using P4Runtime, the controller can send/receive messages to/from the switch over a gRPC connection. 
+P4Runtime allows the controller to access the entities defined in a P4 program, such as tables
+and counters. Scapy is used to send/receive packets over the CPU port. 
 
-   action send_to_cpu() {
-      // TODO: What should you do here?
-    }
+In the first stage, the students are required to develop the control plane to support static routing, including:
 
-    // TODO: Add all tables and actions
+1. Handling ARP messages, e.g.,:
+   - Updating the ARP table in the data plane.
+   - Sending ARP requests.
+   - Removing entries in the ARP table that have timed out.
+   - Queueing packets that are pending ARP replies.
 
-    apply {
-        // TODO: Add your control flow
-        // The following is a dummy code that will return the packet "as is" to the source
-        standard_metadata.egress_spec = standard_metadata.ingress_port
-    }
-}
+2. Handling ICMP messages, e.g.,:
+   - Responding to ICMP echo requests.
+   - Generating ICMP host unreachable packets.
 
-control MyEgress(inout headers hdr,
-                 inout metadata meta,
-                 inout standard_metadata_t standard_metadata) {
-    apply { }
-}
+3. Handling corrupted or otherwise incorrect IP packets, and any other packets sent directly to the router.
 
-control MyComputeChecksum(inout headers  hdr, inout metadata meta) {
-    apply {
-       // TODO: Update checksum 
-    }
-}
+After the first stage, it is recommended to run a basic functionality test, and a first interoperability test between teams.
 
-control MyDeparser(packet_out packet, in headers hdr) {
-    apply {
-        packet.emit(hdr.ethernet);
-       //TODO: Add all other headers
-    }
-}
+In the second stage, students are required to implement [PW-OSPF (link to wiki page)](https://github.com/p4lang/p4pi/wiki/PWOSPF) , a simplified version
+of OSPFv2. This includes, but is not limited to (read the protocol!):
 
-V1Switch(MyParser(), MyVerifyChecksum(), MyIngress(), MyEgress(), MyComputeChecksum(), MyDeparser()) main;
-```
+1. Broadcasting periodic HELLO packets.
 
-</p>
-</details>
+2. Populating the routing table with information received in HELLO packets.
 
-<details>
-<summary>Python Starter Code</summary>
-<p>
+3. Generating and processing link state update messages (LSU). 
 
-```python
-from select import select
-from scapy.all import conf, ETH_P_ALL, MTU, plist, Packet, Ether, IP, ARP
-from scapy.packet import Packet, bind_layers
-from threading import Thread
+4. Calculating the shortest path to every other router, using Djikstra's algorithm.
+
+5. Updating the data plane's forwarding table with next hops.
 
 
-ARP_OP_REPLY = 0x0002
-ARP_OP_REQ = 0x0001
-ARP_TIMEOUT = 30
-HELLO_TYPE = 0x01
-HELLO_TYPE = 0x01
-ICMP_ECHO_REPLY_CODE = 0x00
-ICMP_ECHO_REPLY_TYPE = 0x00
-ICMP_HOST_UNREACHABLE_CODE = 0x01
-ICMP_HOST_UNREACHABLE_TYPE = 0x03
-ICMP_PROT_NUM = 0x01
-LSU_TYPE = 0x04
-OSPF_PROT_NUM = 0x59
-OSPF_PROT_NUM = 0x59
-PWOSPF_HELLO_DEST = '224.0.0.5'
-TYPE_CPU_METADATA = 0x080a
+# Evaluation
 
+Students can test their router in two modes: standalone or connected to a group of routers.
 
-def sniff(store=False, prn=None, lfilter=None, stop_event=None, refresh=.1, *args, **kwargs):
-    s = conf.L2listen(type=ETH_P_ALL, *args, **kwargs)
-    lst = []
-    try:
-        while True:
-            if stop_event and stop_event.is_set():
-                break
-            sel = select([s], [], [], refresh)
-            if s in sel[0]:
-                p = s.recv(MTU)
-                if p is None:
-                    break
-                if lfilter and not lfilter(p):
-                    continue
-                if store:
-                    lst.append(p)
-                if prn:
-                    r = prn(p)
-                    if r is not None:
-                        print(r)
-    except KeyboardInterrupt:
-        pass
-    finally:
-        s.close()
-    return plist.PacketList(lst, "Sniffed")
+## Standalone mode
+ In standalone mode, the router is connected to one or more laptops. 
 
+In this mode, it is possible to test that some functions are acting correctly:
+- ARP
+- ICMP (e.g., using ping)
+- IPv4/IPv6. 
 
-class Interface():
-    def __init__(self, addr, mask, helloint, port):
-        # TODO: Handle neighbors
+In addition, the following method may be used to test a router. First, create virtual Ethernet (veth) interface pairs, moving one end of each pair to another network namespace. Then, attach the interface that is visible in the root namespace to the switch and send traffic to it.
 
+One can test that entries are added and deleted from the routing table using the P4Runtime Shell. 
 
-class ARPManager(Thread):
-    def __init__(self, cntrl):
-        super(ARPManager, self).__init__()
-        self.cntrl = cntrl
+A basic performance test can be done by running iperf between two laptops with P4Pi in the middle. By comparing the throughput using a direct connection or with P4Pi in the middle, it is possible to assess the limitations of the implementation.
 
-    def run(self):
-        # TODO: Handle ARP packets
-        pass
+## Interoperability
 
+One of the fun parts of the project is interoperability tests between multiple projects.
 
-class HelloManager(Thread):
-    def __init__(self, cntrl, intf):
-        super(HelloManager, self).__init__()
-        self.cntrl = cntrl
-        self.intf = intf
+To perform tests with multiple P4Pi devices, you can construct a network topology such as the one illustrated in the figure below.
 
-    def run(self):
-        # TODO: Handle Hello packets
-        pass
-
-
-class LSUManager(Thread):
-    def __init__(self, cntrl, lsuint):
-        super(LSUManager, self).__init__()
-        self.lsuint = lsuint
-        self.cntrl = cntrl
-
-    def run(self):
-        # TODO: Handle LSU packets
-
-
-class RouterController(Thread):
-    def __init__(self, sw, routerID, MAC, areaID, intfs, lsuint=2, start_wait=0.3):
-        # TODO: Create a PWOSPF Controller
-        super(RouterController, self).__init__()
-        pass
-
-
-class CPUMetadata(Packet):
-    name = "CPUMetadata"
-    fields_desc = [
-        # TODO: Create CPUMetadata packet fields
-    ]
-
-
-class PWOSPF(Packet):
-    name = "PWOSPF"
-    fields_desc = [
-        # TODO: Create PWOSPF packet fields
-    ]
-
-
-class Hello(Packet):
-    name = "Hello"
-    fields_desc = [
-        # TODO: Create Hello packet fields
-    ]
-
-
-class LSUad(Packet):
-    name = "LSUad"
-    fields_desc = [
-        # TODO: Create LSUad packet fields
-    ]
-
-
-class LSU(Packet):
-    name = "LSU"
-    fields_desc = [
-        # TODO: Create LSU packet fields
-    ]
-
-bind_layers(Ether, CPUMetadata, type=TYPE_CPU_METADATA)
-bind_layers(CPUMetadata, IP, origEtherType=0x0800)
-bind_layers(CPUMetadata, ARP, origEtherType=0x0806)
-bind_layers(IP, PWOSPF, proto=OSPF_PROT_NUM)
-bind_layers(PWOSPF, Hello, type=HELLO_TYPE)
-bind_layers(PWOSPF, LSU, type=LSU_TYPE)
-```
-
-</p>
-</details>  
-
-
-
-# Interoperability
-
-Students can test their router in two modes: standalone or connected to a group of routers. In standalone mode, the router is connected to one or more laptops. In this mode, it is possible to test that a range of functions are acting correctly, including ARP, ICMP (e.g., using ping), and IPv4/IPv6. In addition, the following method may be used to test a router. First, create virtual Ethernet (veth) interface pairs, moving one end of each pair to another network namespace. Then, attach the interface that is visible in the root namespace to the switch and send traffic to it. Moreover, one can test that entries are added and deleted from the routing table using the P4Runtime Shell. Finally, a basic performance test can be done by running iperf between two laptops with P4Pi in the middle. By comparing the throughput using a direct connection or with P4Pi in the middle, it is possible to assess the limitations of the implementation.
-
-To perform tests with multiple P4Pi devices, one can construct a network topology such as the one illustrated in the figure below using the 1GbE RJ-45 (Ethernet) port and USB-to-Ethernet adaptors. Each Ethernet interface is configured with a static IP address. Note that the same setup can be first developed and tested on Mininet, using the same compiler, target, P4 code, and control plane.
+To connect to more than one P4Pi, using both the 1GbE RJ-45 (Ethernet) port and USB-to-Ethernet adapters. Each Ethernet interface should be configured with a static IP address. 
 
 <p align="center">
 <img width="600" alt="An example topology used to test the operation of multiple P4Pi Routers" src="https://user-images.githubusercontent.com/9142901/144825316-736f848f-f478-4c30-b28c-2fb5740aefb7.png">
 </p>
 
-The content of this page is based on the courses [CPSC 435/535 Building an Internet Router](https://yale-build-a-router.github.io/) at Yale and [CS344 Build an Internet Router](https://cs344-stanford.github.io/) at Stanford.
+# Reference
+
+Please use the following reference to cite Building an Internet Router using P4Pi:
+
+"Building an Internet Router with P4Pi". Radostin Stoyanov, Adam Wolnikowski, Robert Soulé, Sándor Laki, and Noa Zilberman. 4th P4 Workshop in Europe (EuroP4) 2021, December 2021.
+
+# Credit
+
+The content of this page was developed based on the courses [CPSC 435/535 Building an Internet Router](https://yale-build-a-router.github.io/)(bmv2) at Yale and [CS344 Build an Internet Router](https://cs344-stanford.github.io/)(bmv2 / NetFPGA) at Stanford.
