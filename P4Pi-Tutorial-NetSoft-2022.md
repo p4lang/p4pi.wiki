@@ -1,6 +1,8 @@
 # A half day in person tutorial for P4 educators, enthusiasts and newcomers.
 
 ## Schedule
+Monday, June 27, 2022
+
 14:00 - 15:30 Introduction to P4 and P4Pi
 
 15:30 - 16:10 Hands-on exercises part I: calculator
