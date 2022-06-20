@@ -1,6 +1,10 @@
 # Welcome to the P4Pi Tutorial at NetSoft 2022!
 A half day in person tutorial for P4 educators, enthusiasts and newcomers.
 
+## Location
+Aula B in Politenico di Milano
+[Details](https://netsoft2022.ieee-netsoft.org/venue-travel/)
+
 ## Schedule
 Monday, June 27, 2022
 
