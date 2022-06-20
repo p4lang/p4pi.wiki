@@ -1,4 +1,5 @@
-# A half day in person tutorial for P4 educators, enthusiasts and newcomers.
+# Welcome to the P4Pi Tutorial at NetSoft 2022!
+A half day in person tutorial for P4 educators, enthusiasts and newcomers.
 
 ## Schedule
 Monday, June 27, 2022
