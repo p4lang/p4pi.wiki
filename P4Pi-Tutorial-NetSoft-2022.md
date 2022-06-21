@@ -34,5 +34,25 @@ Monday, June 27, 2022
 
 17:25 - 17:30 Conclusion 
 
-## Equipments
-WIP
+## Intended audiences and required background
+This tutorial is suitable for both P4 newcomers and existing practitioners.
+We expect the audiences to have basic knowledge in computer networking, programming skills, and UNIX-based operating system.
+For the hands-on exercises, the audience is expected to use their own laptop. They can also either use a Raspberry PI, or an image that will be provided by the team to run on their laptop.
+
+## Tutorial materials
+1. Training Materials
+* Introduction to the P4 programming language
+* Introduction to the P4PI platform
+* Build an Internet router with P4Pi
+
+2. P4Pi open repository
+* P4Pi source code
+* Wiki
+* Tools
+* Sample Programs
+* An pre-prepared image
+
+3. A ready to run virtual machine with all the tutorial materials
+
+All materials will be available in a GitHub repository both before and after the tutorial. 
+The attendees will use BMv2 to write the P4 logic onto a Raspberry PI platform (or an image), and they will have opportunities to customize the data and control planes. 
