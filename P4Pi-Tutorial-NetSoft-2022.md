@@ -50,7 +50,7 @@ The tutorial requires participants to bring and use their own laptop.
 
 It is recommended (but not mandatory) to have a Raspberry Pi platform ready for the tutorial. Please refer to our [Required Equipment](https://github.com/p4lang/p4pi/wiki/Required-Equipment) page.
 
-If you don't have a Raspberry Pi platform, you can use a P4App instead. The instructions are [here](https://github.com/ox-computing/P4Pi-Tutorial-NetSoft-2022). Please follow these instructions before the tutorial.
+If you don't have a Raspberry Pi platform, you can use instead P4App. The instructions are [here](https://github.com/ox-computing/P4Pi-Tutorial-NetSoft-2022). 
 
 ## P4Pi Image
 
