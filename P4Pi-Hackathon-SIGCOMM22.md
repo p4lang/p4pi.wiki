@@ -82,7 +82,23 @@ A group can work on a project that applies to more than one track.
 If you are participating in the hackathon, you can propose a project:
 # WIP
 
-## References
+# FAQ
+
+* Q: Can I contribute to more than one track?
+
+  A: Yes, if your project applies to more than one track.
+
+* Q: I don't have a group. Can I still participate?
+
+  A: Yes! we will be forming groups during the hackathon
+
+* Q: I am only starting with P4. Can I still participate?
+
+  A: Yes! beyond the tutorials mentioned above, we will have mentors that will help during the hackathon. The best way to learn P4 is through hands-on experience.
+
+* Q: Is P4Pi just for teaching P4 or networking at large?
+
+  A: We envision P4Pi as a platform for teaching networking at large. As P4Pi is still a puppy, the examples are focused on P4.## References
 
 Please reference the following papers when citing P4Pi:
 * https://github.com/p4lang/p4pi
@@ -90,3 +106,8 @@ Please reference the following papers when citing P4Pi:
 * "P4Pi: P4 on Raspberry Pi for Networking Education". Sándor Laki, Radostin Stoyanov, Dávid Kis, Robert Soulé, Péter Vörös and Noa Zilberman. ACM SIGCOMM Computer Communication Review, Volume 51, Number 3, July 2021
 
 * "Building an Internet Router with P4Pi". Radostin Stoyanov, Adam Wolnikowski, Robert Soulé, Sándor Laki, and Noa Zilberman. 4th P4 Workshop in Europe (EuroP4) 2021, December 2021.
+
+### Organizers
+
+The following have contributed to the organization of this hackathon:
+Damu Ding (Oxford), Xinpeng Hong (Oxford), Sandor Laki (ELTE), Fernando Ramos (IST Lisbon), Salvatore Signorello (Lisbon), Robert Soulé (Yale), Mingyuan Zang (DTU), Noa Zilberman (Oxford)
