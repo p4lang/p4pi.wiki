@@ -4,7 +4,7 @@ A half day in person hackathon for P4 educators, enthusiasts and newcomers.
 
 ## Time and Location
 
-Friday, August 26, 2022 13:30-18:00
+Friday, August 26, 2022 13:30-18:00 CET
 
 Beurs van Berlage conference venue, Amsterdam
 [Details](https://conferences.sigcomm.org/sigcomm/2022/venue.html)
