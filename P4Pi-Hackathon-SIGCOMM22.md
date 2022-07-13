@@ -79,7 +79,7 @@ A group can work on a project that applies to more than one track.
 ## Proposed Projects
 
 If you are participating in the hackathon, you can propose a project:
-# WIP
+## TBA
 
 # FAQ
 
