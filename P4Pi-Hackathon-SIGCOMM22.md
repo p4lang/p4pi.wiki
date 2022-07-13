@@ -27,7 +27,7 @@ The exact room is TBA.
 
 
 ## Audience Expectations and Prerequisites
-This hackathon is suitable for both P4 newcomers and existing practitioners. We expect the audiences to have basic knowledge in computer networking, programming skills, and UNIX-based operating system. For the hands-on project, a Raspberry Pi 4 model B is highly recommended. However, it is not mandatory to have a Raspberry Pi in order to take part in the hackathon. The audience can also use their own laptop as part of the hackathon. They can also either use a Raspberry PI, or an image that will be provided by the team to run on their laptop. A virtual machine image with all the necessary development tools and a pre-configured P4Pi image (Raspbian OS with T4P4S and Bmv2) will be provided to the participants. These will allow an easy use of the Raspberry Pi Image and easy P4Pi installation. Previous knowledge of P4 is recommended but not mandatory. A P4 tutorial will be provided as part of the online materials, as well a P4Pi tutorial.
+This hackathon is suitable for both P4 newcomers and existing practitioners. We expect the audiences to have basic knowledge in computer networking, programming skills, and UNIX-based operating system. 
 
 ## Communication
 
