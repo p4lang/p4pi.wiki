@@ -95,7 +95,7 @@ Please reference the following papers when citing P4Pi:
 
 The following have contributed to the organization of this tutorial (in alphabetic order):
 
-Damu Ding (Ofxord), Fernando Ramos (IST Lisbon), Salvatore Signorello (Lisbon), Robert Soulé (Yale), Noa Zilberman (Oxford)
+Damu Ding (Oxford), Fernando Ramos (IST Lisbon), Salvatore Signorello (Lisbon), Robert Soulé (Yale), Noa Zilberman (Oxford)
 
 ### Slides
 The slides are available [here](https://github.com/ox-computing/P4Pi-Tutorial-NetSoft-2022/tree/main/slides)
