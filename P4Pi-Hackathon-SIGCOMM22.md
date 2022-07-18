@@ -94,7 +94,8 @@ If you are participating in the hackathon, you can propose a project:
 
 * Q: Is P4Pi just for teaching P4 or networking at large?
 
-  A: We envision P4Pi as a platform for teaching networking at large. As P4Pi is still a puppy, the examples are focused on P4.## References
+  A: We envision P4Pi as a platform for teaching networking at large. As P4Pi is still a puppy, the examples are focused on P4. 
+## References
 
 Please reference the following papers when citing P4Pi:
 * https://github.com/p4lang/p4pi
