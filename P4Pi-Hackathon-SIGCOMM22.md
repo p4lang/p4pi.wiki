@@ -76,8 +76,16 @@ A group can work on a project that applies to more than one track.
 ## Proposed Projects
 
 If you are participating in the hackathon, you can propose a project:
-## TBA
-
+ | Track           | Topic             |
+|-----------------|------------------|
+ | Hackers         | IP scrambling            |
+ | Contributors / Hackers | Advanced firewall |
+ | Contributors    | Network configuration        |
+  | Contributors         | Port P4 examples to P4Pi |
+  | Hackers | P4-based games (e.g., Tic-tac, Wordle) |
+ | Educators       | Teaching enhancements    |
+|   ... | ...|
+   
 # FAQ
 
 * Q: Can I contribute to more than one track?
@@ -106,6 +114,6 @@ Please reference the following papers when citing P4Pi:
 
 ### Organizers
 
-The following have contributed to the organization of this hackathon:
+The following have contributed to the organization of this hackathon (in alphabetic order):
 
 Damu Ding (Oxford), Xinpeng Hong (Oxford), Sandor Laki (ELTE), Fernando Ramos (IST Lisbon), Salvatore Signorello (Lisbon), Robert Soulé (Yale), Mingyuan Zang (DTU), Noa Zilberman (Oxford)
