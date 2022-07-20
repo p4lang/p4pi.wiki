@@ -84,7 +84,9 @@ If you are participating in the hackathon, you can propose a project:
   | Contributors         | Port P4 examples to P4Pi |
   | Hackers | P4-based games (e.g., Tic-tac, Wordle) |
  | Educators       | Teaching enhancements    |
+|   Hackers | Network monitoring |
 |   ... | ...|
+
    
 # FAQ
 
