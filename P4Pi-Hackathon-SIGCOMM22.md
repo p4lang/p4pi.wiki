@@ -85,6 +85,7 @@ If you are participating in the hackathon, you can propose a project:
   | Hackers | P4-based games (e.g., Tic-tac, Wordle) |
  | Educators       | Teaching enhancements    |
 |   Hackers | Network monitoring |
+|   Hackers | IoT use cases |
 |   ... | ...|
 
    
