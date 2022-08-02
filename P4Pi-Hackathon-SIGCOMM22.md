@@ -30,7 +30,7 @@ This hackathon is suitable for both P4 newcomers and existing practitioners. We 
 
 Information will be sent by email to registered participants, as well as posted here.
 
-A Slack channel (TBA) will be used before and during the hackathon. Post your questions there!
+The Slack channel [SIGCOMM #sigcomm22-hackathon](https://app.slack.com/client/T0107RGGMU6/C03RPDXG0TU) will be used before and during the hackathon. Post your questions there!
 
 ## Equipment
 
