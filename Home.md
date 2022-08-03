@@ -21,7 +21,7 @@
        * [Simple stateful firewall](https://github.com/p4lang/p4pi/wiki/Example-%235---Simple-stateful-firewall)
     * Bmv2
        * [Simple L3 Forwarding]()
-       * [Calculator]()
+       * [Calculator](https://github.com/p4lang/p4pi/wiki/Example-%232-Calculator-(Bmv2))
 
 * [Creating a new P4 project on P4Pi](https://github.com/p4lang/p4pi/wiki/Creating-a-new-P4-project-on-P4Pi)
     * T4P4S
