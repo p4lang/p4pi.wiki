@@ -119,4 +119,4 @@ Please reference the following papers when citing P4Pi:
 
 The following have contributed to the organization of this hackathon (in alphabetic order):
 
-Damu Ding (Oxford), Xinpeng Hong (Oxford), Sandor Laki (ELTE), Fernando Ramos (IST Lisbon), Salvatore Signorello (Lisbon), Robert Soulé (Yale), Mingyuan Zang (DTU), Noa Zilberman (Oxford)
+Damu Ding (Oxford), Xinpeng Hong (Oxford), Sandor Laki (ELTE), David Kis (ELTE), Fernando Ramos (IST Lisbon), Salvatore Signorello (Lisbon), Robert Soulé (Yale), Mingyuan Zang (DTU), Noa Zilberman (Oxford)
