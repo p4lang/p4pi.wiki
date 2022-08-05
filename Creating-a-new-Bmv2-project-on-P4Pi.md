@@ -36,7 +36,18 @@ sudo simple_switch_CLI
 ```
 
 # Manual execution of your program with verbose output
-
+```
+sudo simple_switch --log-console -i 0@eth0 basic.json &
+```
 # Debugging P4 switch program with gdb
+```
+sudo simple_switch --debugger -i 0@eth0 basic.json &
+``` 
+Please copy the newest version of [p4dbg.py](https://raw.githubusercontent.com/p4lang/behavioral-model/main/tools/p4dbg.py) to /usr/lib/python3/dist-packages/p4dbg.py
+
+Start the debug mode:
+```
+bm_p4dbg
+```
 
 
