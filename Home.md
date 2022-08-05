@@ -25,9 +25,9 @@
 
 * Start a new P4 project on P4Pi
   * T4P4S
-    * [Creating a new T4P4S project on P4Pi](https://github.com/p4lang/p4pi/wiki/Creating-a-new-P4-project-on-P4Pi)
-    * [Running T4P4S with verbose output](https://github.com/p4lang/p4pi/wiki/Creating-a-new-P4-project-on-P4Pi#manual-execution-of-your-program-with-verbose-output)
-    * [Debugging T4P4S switch with gdb](https://github.com/p4lang/p4pi/wiki/Creating-a-new-P4-project-on-P4Pi#debugging-p4-switch-program-with-gdb)
+    * [Creating a new T4P4S project on P4Pi](https://github.com/p4lang/p4pi/wiki/Creating-a-new-T4P4S-project-on-P4Pi)
+    * [Running T4P4S with verbose output](https://github.com/p4lang/p4pi/wiki/Creating-a-new-T4P4S-project-on-P4Pi#manual-execution-of-your-program-with-verbose-output)
+    * [Debugging T4P4S switch with gdb](https://github.com/p4lang/p4pi/wiki/Creating-a-new-T4P4S-project-on-P4Pi#debugging-p4-switch-program-with-gdb)
   * Bmv2
     * [Creating a new Bmv2 project on P4Pi](https://github.com/p4lang/p4pi/wiki/Creating-a-new-Bmv2-project-on-P4Pi)
     * [Running Bmv2 with verbose output](https://github.com/p4lang/p4pi/wiki/Creating-a-new-Bmv2-project-on-P4Pi)
