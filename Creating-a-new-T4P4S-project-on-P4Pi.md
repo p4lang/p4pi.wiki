@@ -1,4 +1,4 @@
-# Creating a new P4 project on P4Pi
+# Creating a new T4P4S project on P4Pi
 
 P4Pi is currently uses T4P4S as a P4 compiler and execution framework. There are many options to compile and run a new P4 project on the [T4P4S GitHub repository](https://github.com/P4EDGE/t4p4s). In this page, we only describe the easiest way to start a new P4 project.
 
