@@ -32,7 +32,7 @@ p4c --target bmv2 --arch v1model --std p4-16 calc.p4
 
 3. Run the compiled program. 
 ```
-sudo simple_switch –i 0@eth0 calc.json     
+sudo simple_switch –i 0@veth0 calc.json     
 ```
 
 4. Run the provided python script under TBD: 
