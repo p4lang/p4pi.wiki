@@ -1,11 +1,11 @@
 # Example #2 - Calculator
 
-
+Source code: [Calculator](https://github.com/p4lang/p4pi/tree/master/examples/bmv2/calc)
 
 ## Introduction 
 This exercise requires implementing a basic calculator using a custom protocol header written in P4. The header will contain an operation to perform (e.g., addition, subtraction) and two operands. When a switch receives a calculator packet header, it will execute the operation on the operands, and return the result to the sender. 
 
-A skeleton P4 program named calc.p4 is located under TBD, and initially drops all packets. Your task is to extend it to properly implement the calculator logic.  
+A skeleton P4 program named `calc.p4` is located under `p4pi/tree/master/examples/bmv2/calc`, and initially drops all packets. Your task is to extend it to properly implement the calculator logic.  
 
 ## Step 1: Setup and run the (incomplete) starter code
 In this exercise you will use two machines: your laptop, and a Raspberry Pi, connected directly using a single Ethernet cable (strongly recommended). The cable should be connected from the laptop’s USB adapter to the Raspberry Pi’s Ethernet port (no adapter).  We also provide a wifi connection option if you do not have an Ethernet cable and/or a USB adapter. However, your laptop will not be able to access the Internet through wifi.
@@ -104,4 +104,4 @@ correct result:
 ```
 
 ### Solution
-The solution is available in TBD
+The solution is available in [https://github.com/p4lang/p4pi/tree/master/examples/bmv2/calc/solution](https://github.com/p4lang/p4pi/tree/master/examples/bmv2/calc/solution)
