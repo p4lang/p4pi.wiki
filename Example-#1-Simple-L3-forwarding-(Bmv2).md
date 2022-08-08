@@ -51,7 +51,7 @@ USB1B: IP address: 169.254.18.164, MAC address e.g.0c:37:96:5f:8a:0e
 
 ## Configuration steps
 * Login to Raspberry Pi #1 (switch) 
-* Check the interfaces (USB adapters) that connect to the other two Raspberry Pis by using `ip a`: 
+* Check the interfaces (USB adapters) that connect to the other two hosts by using `ip a`: 
 ![](https://github.com/p4lang/p4pi/blob/master/docs/images/switch_interface.png)
 
 In our example, there are two interfaces: USB-1A is enx0c37965f8a20 connected to host 1 (host1 ETH0) and USB-1B is enx0c37965f8a0e connected to host 2 (host2 ETH2). Both interfaces (USB-1A and USB-1B) are assigned an IP address, one is 169.254.21.220/16, and the other is 169.254.18.164/16. 
