@@ -27,4 +27,4 @@
   * Bmv2
     * [Creating a new Bmv2 project on P4Pi](https://github.com/p4lang/p4pi/wiki/Creating-a-new-Bmv2-project-on-P4Pi)
     * [Running Bmv2 with verbose output](https://github.com/p4lang/p4pi/wiki/Creating-a-new-Bmv2-project-on-P4Pi#manual-execution-of-your-program-with-verbose-output)
-    * [Debugging Bmv2 switch with gdb](https://github.com/p4lang/p4pi/wiki/Creating-a-new-Bmv2-project-on-P4Pi#manual-execution-of-your-program-with-verbose-output)
+    * [Debugging Bmv2 switch with gdb](https://github.com/p4lang/p4pi/wiki/Creating-a-new-Bmv2-project-on-P4Pi#debugging-p4-switch-program-with-gdb)
