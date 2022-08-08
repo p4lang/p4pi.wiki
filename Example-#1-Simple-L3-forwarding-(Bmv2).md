@@ -28,7 +28,7 @@ Implement the switch based on the skeleton program l2switch.p4.Replace all TODO 
 3. Set the appropriate output port.
 
 The following figure shows the configuration using 3 connected Raspberry Pis:
-FIG
+![](https://github.com/p4lang/p4pi/blob/master/docs/images/bmv2_setup.png)
 
 The following is an example of an expected configuration. MAC addresses will be different. IP addresses may be different. Importantly, each subnet needs to use the same sub-domain (e.g., 169.254.21.0/16):  
 ETH0: IP address: 169.254.21.222, MAC address e.g.e4:5f:01:8c:7e:52  
@@ -39,7 +39,7 @@ USB1B: IP address: 169.254.18.164, MAC address e.g.0c:37:96:5f:8a:0e
 ## Configuration steps
 * Login to Raspberry Pi #1 (switch) 
 * Check the interfaces (USB adapters) that connect to the other two Raspberry Pis by using `ip a`: 
-FIG
+![](https://github.com/p4lang/p4pi/blob/master/docs/images/switch_interface.png)
 
 In our example, there are two interfaces: USB-1A is enx0c37965f8a20 connected to host 1 (Raspberry Pi #0 ETH0) and USB-1B is enx0c37965f8a0e connected to host 2 (Raspberry Pi #2 ETH2). Both interfaces (USB-1A and USB-1B) are assigned an IP address, one is 169.254.21.220/16, and the other is 169.254.18.164/16. 
 
@@ -116,6 +116,6 @@ simple_switch_CLI < commands.txt
 ```
 ping 169.254.18.165 
 ```
-FIG
+![](https://github.com/p4lang/p4pi/blob/master/docs/images/results.png)
 
 When compiling the original (empty) P4 program, any attempt to ping will fail, because the switch is programmed to drop all packets on arrival. If your code was implemented correctly and the configurations of hosts are correct, you should be able to ping between devices. Try also running an iperf test! 
