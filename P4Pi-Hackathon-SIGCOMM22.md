@@ -57,6 +57,16 @@ The following four short videos by Stephen Ibanez are also recommended:
 
 In addition, it is helpful to go through the [tutorial exercises on Github](https://github.com/p4lang/tutorials).
 
+## Start programming P4 in `p4app`
+`p4app` is a docker-based tool that can be used to develop, run, debug, and test P4 programs. In `p4app`, the software switch running the developed P4 program can be tested in an emulated environment called `mininet`.
+
+In case that you do not have a Raspberry Pi but you want to participate in the event, we strongly recommend you to start with `p4app` since this tool is easy to install and simple to use.
+
+Our team have already prepared two examples in `p4app` that will help you to quickly get familiar with P4.
+
+All instructions related to `p4app` are available in [https://github.com/p4lang/p4pi/tree/master/p4app](https://github.com/p4lang/p4pi/tree/master/p4app).
+
+
 ## Getting started with P4Pi
 
 The [P4Pi videos playlist](https://youtube.com/playlist?list=PLf7HGRMAlJBw2uudODtQT2B7JRcNgm-vV) provides an introduction to P4Pi, and shows how to use it.
