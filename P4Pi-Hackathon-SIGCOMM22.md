@@ -64,7 +64,8 @@ In case that you do not have a Raspberry Pi but you want to participate in the e
 
 Our team have already prepared two examples in `p4app` that will help you to quickly get familiar with P4.
 
-All instructions related to `p4app` are available in [https://github.com/p4lang/p4pi/tree/master/p4app](https://github.com/p4lang/p4pi/tree/master/p4app).
+All instructions related to `p4app` are available in [Start programming P4 in p4app
+](https://github.com/p4lang/p4pi/tree/master/p4app).
 
 
 ## Getting started with P4Pi
