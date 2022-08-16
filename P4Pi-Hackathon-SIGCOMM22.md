@@ -1,6 +1,6 @@
 # Welcome to the P4Pi Hackathon at SIGCOMM 2022!
 
-A half day in person hackathon for P4 educators, enthusiasts and newcomers. 
+A half day, in-person hackathon for P4 educators, enthusiasts and newcomers. 
 
 ## Time and Location
 
@@ -38,11 +38,15 @@ The hackathon requires participants to bring and use their own laptop.
 
 It is recommended (but not mandatory) to have a Raspberry Pi platform ready for the tutorial. Please refer to our [Required Equipment](https://github.com/p4lang/p4pi/wiki/Required-Equipment) page.
 
+
+
 ## P4Pi Image
 
 We strongly recommend preparing a microSD card with the latest P4Pi image prior to the hackathon, as downloading the image and copying it can take significant time. To do so, follow the instructions on the [Installing P4Pi](https://github.com/p4lang/p4pi/wiki/Installing-P4Pi) page. 
 
 Alternatively, we will provide a virtual machine (VM) so that participants can also enjoy the P4Pi environment on their own laptop if they do not have a Raspberry Pi.
+
+If you don't have a Raspberry Pi, you can get started using p4app. [See below for details](#Using-p4app)
 
 ## Learning P4
 
@@ -57,15 +61,14 @@ The following four short videos by Stephen Ibanez are also recommended:
 
 In addition, it is helpful to go through the [tutorial exercises on Github](https://github.com/p4lang/tutorials).
 
-## Start programming P4 in `p4app`
-`p4app` is a docker-based tool that can be used to develop, run, debug, and test P4 programs. In `p4app`, the software switch running the developed P4 program can be tested in an emulated environment called `mininet`.
+## Using p4app
 
-In case that you do not have a Raspberry Pi but you want to participate in the event, we strongly recommend you to start with `p4app` since this tool is easy to install and simple to use.
+If you don't have a Raspberry Pi, but you want to participate in the hackathon, we recommend you to start with `p4app`. 
+`p4app` is a docker-based tool that can be used to develop, run, debug, and test P4 programs.  It is easy to install and simple to use. `p4app` uses a software switch to run the developed P4 program, and `mininet` can be used for testing in an emulation environment.
 
-Our team have already prepared two examples in `p4app` that will help you to quickly get familiar with P4.
+Our team has prepared two `p4app` examples that will help you to quickly get started.
 
-All instructions related to `p4app` are available in [Start programming P4 in p4app
-](https://github.com/p4lang/p4pi/tree/master/p4app).
+The instructions related to `p4app` are available in the dedicated [`p4app` folder](https://github.com/p4lang/p4pi/tree/master/p4app) .
 
 
 ## Getting started with P4Pi
@@ -82,11 +85,12 @@ As P4Pi is useful to different groups of users, there will be 3 project tracks:
 * Contributors - for participants with previous knowledge in P4 who want to port their code to P4PI or to develop better tools, more applications or other target specific projects.
 * Hackers - for participants with expert knowledge in P4 who wish to use the platform for research and development purposes, explore new use cases and come up with cool ideas.
 
-A group can work on a project that applies to more than one track.
+A hackathon project can belong to one or more of the tracks above. No restrictions!
 
 ## Proposed Projects
 
-If you are participating in the hackathon, you can propose a project:
+Some proposed project ideas (contact us to suggest more!):
+
  | Track           | Topic             |
 |-----------------|------------------|
  | Hackers         | IP scrambling            |
@@ -102,10 +106,6 @@ If you are participating in the hackathon, you can propose a project:
    
 # FAQ
 
-* Q: Can I contribute to more than one track?
-
-  A: Yes, if your project applies to more than one track.
-
 * Q: I don't have a group. Can I still participate?
 
   A: Yes! we will be forming groups during the hackathon
@@ -114,9 +114,14 @@ If you are participating in the hackathon, you can propose a project:
 
   A: Yes! beyond the tutorials mentioned above, we will have mentors that will help during the hackathon. The best way to learn P4 is through hands-on experience.
 
+* Q: Can I contribute to more than one track?
+
+  A: Yes, a project can apply to more than one track.
+
 * Q: Is P4Pi just for teaching P4 or networking at large?
 
-  A: We envision P4Pi as a platform for teaching networking at large. As P4Pi is still a puppy, the examples are focused on P4. 
+  A: We envision P4Pi as a platform for teaching networking at large, and it was already used this way in course. As P4Pi is still a puppy, the examples are focused on P4. 
+
 ## References
 
 Please reference the following papers when citing P4Pi:
