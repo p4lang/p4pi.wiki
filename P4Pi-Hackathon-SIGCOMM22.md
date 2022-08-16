@@ -9,7 +9,7 @@ Friday, August 26, 2022 13:30-18:00 CET
 Beurs van Berlage conference venue, Amsterdam
 [Details](https://conferences.sigcomm.org/sigcomm/2022/venue.html)
 
-The exact room is TBA.
+The room is Graanbeurszaal.
 
 
 ## Agenda
