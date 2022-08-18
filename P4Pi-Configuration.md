@@ -29,7 +29,8 @@ The initial password is `raspberry`. **You should change the password after the 
 ```console
 ssh pi@192.168.4.1
 ```
-
+## Examples
+### T4P4S
 P4Pi includes a number of P4 examples out-of-the-box stored in the `/root/t4p4s/examples` folder. You can run an existing P4 example program through ssh as follows:
 
 ```console
@@ -40,8 +41,11 @@ systemctl restart t4p4s.service
 
 Where `l2switch` is name of the P4 example. The T4P4S systemd service runs the `t4p4s-start` command. This command reads the name of the T4P4S example from `/root/t4p4s-switch`, then it would compile and run it.
 
-### Custom P4 Program
+### Bmv2
+Please refer to [Running-P4-examples-on-P4Pi#bmv2](https://github.com/p4lang/p4pi/wiki/Running-P4-examples-on-P4Pi#bmv2).
 
+## Custom P4 Program
+### T4P4S 
 To run a P4 program with T4P4S, you first need to add you P4 file in the `/root/t4p4s/examples` folder.
 
 Then you need to add a line in the `/root/t4p4s/examples.cfg` configuration file.
@@ -51,6 +55,9 @@ l2switch    arch=dpdk hugepages=1024 model=v1model smem vethmode pieal piports
 ```
 
 By default, all T4P4S example programs use the [EAL options](https://doc.dpdk.org/guides/linux_gsg/linux_eal_parameters.html) specified with `pieal` and `piports`. You can edit these options in `/root/t4p4s/opts_dpdk.cfg`.
+
+### Bmv2
+Please refer to [Creating a new Bmv2 project on P4Pi](https://github.com/p4lang/p4pi/wiki/Creating-a-new-Bmv2-project-on-P4Pi).
 
 ## Access Point
 
