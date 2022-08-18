@@ -44,8 +44,6 @@ It is recommended (but not mandatory) to have a Raspberry Pi platform ready for 
 
 We strongly recommend preparing a microSD card with the latest P4Pi image prior to the hackathon, as downloading the image and copying it can take significant time. To do so, follow the instructions on the [Installing P4Pi](https://github.com/p4lang/p4pi/wiki/Installing-P4Pi) page. 
 
-Alternatively, we will provide a virtual machine (VM) so that participants can also enjoy the P4Pi environment on their own laptop if they do not have a Raspberry Pi.
-
 If you don't have a Raspberry Pi, you can get started using p4app. [See below for details](#Using-p4app)
 
 ## Learning P4
