@@ -45,10 +45,10 @@ The following figure shows the configuration using a Raspberry Pi as a switch:
 ![](https://github.com/p4lang/p4pi/blob/master/docs/images/bmv2_setup.png)
 
 The following is an example of an expected configuration. MAC addresses will be different. IP addresses may be different. Importantly, each subnet needs to use the same sub-domain (e.g., 169.254.21.0/16):  
-ETH0: IP address: 169.254.21.222, MAC address e.g.e4:5f:01:8c:7e:52  
-ETH2: IP address: 169.254.18.165, MAC address e.g.e4:5f:01:8d:d2:a6  
-USB1A: IP address: 169.254.21.220, MAC address e.g.0c:37:96:5f:8a:20  
-USB1B: IP address: 169.254.18.164, MAC address e.g.0c:37:96:5f:8a:0e  
+ETH0: IP address: 169.254.21.222, MAC address: e4:5f:01:8c:7e:52  
+ETH2: IP address: 169.254.18.165, MAC address: e4:5f:01:8d:d2:a6  
+USB1A: IP address: 169.254.21.220, MAC address: 0c:37:96:5f:8a:20  
+USB1B: IP address: 169.254.18.164, MAC address: 0c:37:96:5f:8a:0e  
 
 ## Configuration steps
 * Login to Raspberry Pi #1 (switch) 
