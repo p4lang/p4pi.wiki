@@ -1,6 +1,6 @@
-[!]**To run this example, you need to prepare 2 laptops and 1 Raspberry Pis, the two laptops can be replaced to two Pis**
+**To run this example, you need to prepare 2 laptops and 1 Raspberry Pis, the two laptops can be replaced to two Pis**
 ===============================================================
-[!] This exercise may take a few hours for beginners, but you will learn a lot of networking knowledge
+This exercise may take a few hours for beginners, but you will learn a lot of networking knowledge
 ===============================================================
 
 Source code: [Simple L3 forwarding](https://github.com/p4lang/p4pi/tree/master/examples/bmv2/l3forwarding)
