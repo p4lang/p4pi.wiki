@@ -1,9 +1,10 @@
-**To run this example, you need to prepare 2 laptops and 1 Raspberry Pis, the two laptops can be replaced to two Pis**
-===============================================================
-This exercise may take a few hours for beginners, but you will learn a lot of networking knowledge
-===============================================================
-
 Source code: [Simple L3 forwarding](https://github.com/p4lang/p4pi/tree/master/examples/bmv2/l3forwarding)
+
+Before starting
+=========
+1. To run this example, you need to prepare 2 laptops and 1 Raspberry Pis, the two laptops can be replaced to two Pis
+2. This exercise may take a few hours for beginners, but you will learn a lot of networking knowledge
+
 # Introduction
 
 In this example, you will develop a P4 program that implements basic forwarding for IPv4. With IPv4 forwarding, the switch must perform the following actions for every packet: 
@@ -16,7 +17,7 @@ Your switch will have a single table, which the control plane will populate with
 
 
 ## Setup
-[!]**The evaluation of this project requires 1 Raspberry Pis and 2 laptops, or 3 Raspberry Pis**. Please work in groups to test this assignment if you do not have enough devices.
+**The evaluation of this project requires 1 Raspberry Pis and 2 laptops, or 3 Raspberry Pis**. Please work in groups to test this assignment if you do not have enough devices.
 
 The roles of the devices:
 * Laptop/Raspberry Pi #0 –host 1
@@ -51,8 +52,11 @@ USB1B: IP address: 169.254.18.164, MAC address e.g.0c:37:96:5f:8a:0e
 
 ## Configuration steps
 * Login to Raspberry Pi #1 (switch) 
+
 * Check the interfaces (USB adapters) that connect to the other two hosts by using `ip a`: 
+
 ![](https://github.com/p4lang/p4pi/blob/master/docs/images/switch_interface.png)
+
 
 In our example, there are two interfaces: USB-1A is enx0c37965f8a20 connected to host 1 (host1 ETH0) and USB-1B is enx0c37965f8a0e connected to host 2 (host2 ETH2). Both interfaces (USB-1A and USB-1B) are assigned an IP address, one is 169.254.21.220/16, and the other is 169.254.18.164/16. 
 
