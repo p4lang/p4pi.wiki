@@ -58,7 +58,7 @@ USB1B: IP address: 169.254.18.164, MAC address: 0c:37:96:5f:8a:0e
 ![](https://github.com/p4lang/p4pi/blob/master/docs/images/switch_interface.png)
 
 
-In our example, there are two interfaces: USB-1A is enx0c37965f8a20 connected to host 1 (host1 ETH0) and USB-1B is enx0c37965f8a0e connected to host 2 (host2 ETH2). Both interfaces (USB-1A and USB-1B) are assigned an IP address, one is 169.254.21.220/16, and the other is 169.254.18.164/16. 
+In our example, there are two interfaces: USB-1A is enx0c37965f8a20 connected to host 1 (host1 ETH0) and USB-1B is enx0c37965f8a0e connected to host 2 (host2 ETH2). Both interfaces (USB-1A and USB-1B) need to be assigned an IP address, one is 169.254.21.220/16, and the other is 169.254.18.164/16. 
 
 * Login to host 1
 * Setup a static IP for host 1 (must match the subnet of USB-1A): 
@@ -100,7 +100,7 @@ sudo arp -s 169.254.18.165 e4:5f:01:8d:d2:a6
 ```
 p4c --target bmv2 --arch v1model --std p4-16 basic.p4 
 ```
-* Run the JSON file with two interfaces that connect to other two Raspberry Pis. 
+* Run the JSON file with two interfaces that connect to other two hosts. 
 ```
 simple_switch -i 0@enx0c37965f8a20 -i 1@enx0c37965f8a0e basic.json & 
 ```
