@@ -20,9 +20,9 @@ Your switch will have a single table, which the control plane will populate with
 **The evaluation of this project requires 1 Raspberry Pis and 2 laptops, or 3 Raspberry Pis**. Please work in groups to test this assignment if you do not have enough devices.
 
 The roles of the devices:
-* Laptop/Raspberry Pi #0 –host 1
+* Laptop (or Raspberry Pi) #0 –host 1
 * Raspberry Pi #1 –switch
-* Laptop/Raspberry Pi #2 –host 2
+* Laptop (or Raspberry Pi) #2 –host 2
 
 ## Implementation
 Implement the switch based on the skeleton program basic.p4. Replace all TODO comments with your code. Make sure to implement parser, deparser, match-action control logic etc.
