@@ -91,7 +91,7 @@ sudo arp -s 169.254.21.222 e4:5f:01:8c:7e:52
 ```
 sudo ip route add dev eth0 169.254.18.165 
 ```
-* Go back to the terminal of Raspberry #0 (host 1) and configure the static ARP, so it can also reach host 2: 
+* Go back to the terminal of host 1 and configure the static ARP, so it can also reach host 2: 
 ```
 sudo arp -s 169.254.18.165 e4:5f:01:8d:d2:a6   
 ```
