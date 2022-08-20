@@ -2,7 +2,7 @@
 
 P4Pi is based on the Raspberry Pi Platform. You will need the following:
 
-1. Raspberry Pi 4 Model B - 4GB see [Raspberry Pi website](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
+1. Raspberry Pi 4 Model B - (RAM >= 4GB) see [Raspberry Pi website](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
 
 2. Raspberry Pi 4  USB-C Power Supply [see Raspberry Pi website](https://www.raspberrypi.org/products/type-c-power-supply/)
 
@@ -32,7 +32,5 @@ P4Pi is based on the Raspberry Pi Platform. You will need the following:
    * An Ethernet cable is required for *some* exercises, to connect P4Pi to a desktop/laptop, and is strongly recommended.
 
 ## Compatibility
-
-P4Pi is also compatible with Raspberry Pi 4 Model B - 8GB.
 
 At this time, no other Raspberry Pi models were tested for compatibility.
