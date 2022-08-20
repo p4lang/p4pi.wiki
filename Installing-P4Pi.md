@@ -1,5 +1,7 @@
 # Installing P4Pi
 
+**Notice: Always install a P4Pi image and not the official Raspberry Pi image.**
+
 ## Preparing the SD Card
 
 ### Option 1: Using Raspberry Pi Imager (Recommended)
@@ -20,27 +22,29 @@ You will need to extract the image, and about 5GB of free disk space:
       tar xf p4pi-image-<version>.tar.xz
 
 2. Install and run the Raspberry Pi Imager [available here](https://www.raspberrypi.org/software/) or [here](https://github.com/raspberrypi/rpi-imager/releases).
-4. If you are using a new microSD card:
+3. If you are using a new microSD card, first format your microSD as follows:
 
-    a. Under Operating System select Erase 
+    a. Under _Operating System_ select _Erase_
 
-    b. Under Storage select microSD
+    b. Under _Storage_ select your microSD
 
-    c. Select Write
+    c. Select _Write_, and wait for the process to complete
 
-5. Under Operating System, select _Use custom_, and point to the P4Pi image file
+4. Then install on the microSD card the downloaded P4Pi image as follows: 
+
+> a. Under _Operating System_, select _Use custom_, and point to the P4Pi image file
 
 ![Select Custom Image](https://github.com/p4lang/p4pi/blob/master/docs/images/image_custom.png)
 
-6. Under Storage select microSD
+> b. Under _Storage_ select your microSD card
 
 ![Select Storage](https://github.com/p4lang/p4pi/blob/master/docs/images/image_storage.png)
 
-7. Select Write, and write for the process to complete
+> c. Select _Write_, and wait for the process to complete
 
 ![Select Write](https://github.com/p4lang/p4pi/blob/master/docs/images/image_write.png)
 
-8. plug the SD card into the Raspberry Pi
+5. plug the SD card into the Raspberry Pi
 
 ### Option 2: Using dd (For experts)
 **Beware: If you choose the wrong device, you might overwrite important parts of your system. Double check it's the correct device!**
@@ -49,9 +53,7 @@ You will need to extract the image, and about 5GB of free disk space:
 
    `sudo dd if=p4pi-2021-07-22-dfc5edc3-lite.img of=/dev/mmcblk0 bs=64k oflag=dsync status=progress`
 
-3. plug the SD card into the Raspberry Pi.
+3. Plug the SD card into the Raspberry Pi.
 
 ## Connecting Raspberry Pi
 If you have a brand new Raspberry Pi, follow the setup instructions at the [Raspberry Pi Website](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up/3). 
-
-**Notice: Always install a P4Pi image and not the official Raspberry Pi image.**
