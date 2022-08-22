@@ -7,13 +7,13 @@
 ### Option 1: Using Raspberry Pi Imager (Recommended)
 1. Download the most recent P4Pi image from the P4Pi repository. 
 
-[Releases are available here](https://github.com/p4lang/p4pi/releases). Click on "Assets" and download the zip file.
+[The latest release is available here](https://ikelte-my.sharepoint.com/:u:/g/personal/lakis_inf_elte_hu/EVflNsmzUGlCudSOQOzfKjYBIu0a1_cVfJL9Wx_M8uTQuw?e=Wk6fjK).
 
 While released images are recommended, [recent development images are available here](https://github.com/p4lang/p4pi/actions). Choose the most recent workflow run, and download its artifact (bottom of the page). Note that after some time development images become unavailable.
 
 You will need to extract the image, and about 5GB of free disk space:
 
-   a. First unzip the image:
+   a. First unzip the image (note that the latest Raspberry Pi Imager can directly burn the zipped imageand thus this step is not required):
 
       unzip p4pi-image-<version>.zip
 
