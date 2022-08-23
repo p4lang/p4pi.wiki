@@ -69,5 +69,5 @@ sudo arp-scan -l -I <Ethernet interface>
 ```console
 ssh pi@<IP address>
 ```
-## Running a Custom P4 Program
+## Deploying a Custom P4 Program
 You can upload your P4 program as a single P4 file via the P4Pi web interface. If your program consists or multiple files or for any other reason, you can deploy and run your custom program manually as described in [Start a new P4 project on P4Pi](https://github.com/p4lang/p4pi/wiki/Start-a-new-project-on-P4Pi).
