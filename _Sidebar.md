@@ -16,6 +16,8 @@
     * [Traffic filter](https://github.com/p4lang/p4pi/wiki/Example-%234---Traffic-filter)
     * [Simple stateful firewall](https://github.com/p4lang/p4pi/wiki/Example-%235---Simple-stateful-firewall)
   * Bmv2
+    * [Simple L2 Switch](https://github.com/p4lang/p4pi/wiki/Example-%231---Simple-L2-switch-(default-program))
+  * Bmv2 (Manual execution)
     * [Simple L3 Forwarding](https://github.com/p4lang/p4pi/wiki/Example-%231-Simple-L3-forwarding-(Bmv2))
     * [Calculator](https://github.com/p4lang/p4pi/wiki/Example-%232-Calculator-(Bmv2))
 
