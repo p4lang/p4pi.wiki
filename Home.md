@@ -22,7 +22,7 @@
        * [Simple L3 Forwarding](https://github.com/p4lang/p4pi/wiki/Example-%231-Simple-L3-forwarding-(Bmv2))
        * [Calculator](https://github.com/p4lang/p4pi/wiki/Example-%232-Calculator-(Bmv2))
 
-* Start a new P4 project on P4Pi
+* [Start a new P4 project on P4Pi](https://github.com/p4lang/p4pi/wiki/Start-a-new-project-on-P4Pi)
   * T4P4S
     * [Creating a new T4P4S project on P4Pi](https://github.com/p4lang/p4pi/wiki/Creating-a-new-T4P4S-project-on-P4Pi)
     * [Running T4P4S with verbose output](https://github.com/p4lang/p4pi/wiki/Creating-a-new-T4P4S-project-on-P4Pi#manual-execution-of-your-program-with-verbose-output)
