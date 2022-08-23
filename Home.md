@@ -9,7 +9,7 @@
     * [Installation](https://github.com/p4lang/p4pi/wiki/Installing-P4Pi)
     * [Configuration](https://github.com/p4lang/p4pi/wiki/P4Pi-Configuration)
     * [Updates](https://github.com/p4lang/p4pi/wiki/P4Pi-Updates)
-    * [P4 Targets](https://github.com/p4lang/p4pi/wiki/P4-Targets)
+    * [P4 Compilers and Targets](https://github.com/p4lang/p4pi/wiki/P4-Compilers-and-Targets)
     * [Available Resources](https://github.com/p4lang/p4pi/wiki/Available-Resources)
 
 * [Running P4 examples on P4Pi](https://github.com/p4lang/p4pi/wiki/Running-P4-examples-on-P4Pi)
