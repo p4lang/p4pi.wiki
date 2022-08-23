@@ -69,47 +69,6 @@ sudo arp-scan -l -I <Ethernet interface>
 ```console
 ssh pi@<IP address>
 ```
-
-## Examples
-The latest release of P4Pi supports T4P4S and BMv2 as P4 targets. In general T4P4S provides better performance but it has no full language support and some additional constraints, while BMv2 has full support of P4 with less performance. There may be slight differences between the example files for T4P4S and BMv2. 
-
-### T4P4S
-P4Pi includes a number of P4 examples out-of-the-box stored in the `/root/t4p4s/examples` folder. You can run an existing P4 example program through ssh as follows (assuming that T4P4S service is enabled):
-
-```console
-sudo -i
-echo l2switch > /root/t4p4s-switch
-systemctl restart t4p4s.service
-```
-
-Where `l2switch` is name of the P4 example. The T4P4S systemd service runs the `t4p4s-start` command. This command reads the name of the T4P4S example from `/root/t4p4s-switch`, then it would compile and run it.
-
-### BMv2
-Out-of-the-box examples for BMv2 are stored in the `/root/bmv2/examples` folder. These examples can be run through either the web interface or ssh as follows (assuming that BMv2 service is enabled):
-
-```console
-sudo -i
-echo l2switch > /root/t4p4s-switch
-systemctl restart bmv2.service
-```
-
-Where `l2switch` is name of the P4 example. The BMv2 systemd service runs the `bmv2-start` command. This command reads the name of the example from `/root/t4p4s-switch`, then it would compile and run it. The resulted json and p4info files will be generated in folder '/root/bmv2/bin'.
-
-**Running examples manually with BMv2 (depricated): **
-Please refer to [Running-P4-examples-on-P4Pi#bmv2](https://github.com/p4lang/p4pi/wiki/Running-P4-examples-on-P4Pi#bmv2).
-
-### Switching between T4P4S and BMv2
-If you use the web interface, no additional steps are needed since the change between services is managed by the platform seamlessly.
-
-In case of running examples manually, you first have to stop and disable the service of the old target, then enable the new target. If the new target is enabled, the example programs can be launched with the commands mentioned above. For example, BMv2 service can be enabled with the following commands:
-
-```console
-systemctl stop t4p4s.service
-systemctl disable t4p4s.service
-systemctl enable bmv2.service
-```
-Switching from BMv2 to T4P4S can be done similarly.
-
 ## Running a Custom P4 Program
 You can upload your P4 program as a single P4 file via the web interface. If your program consists or multiple files or for any other reasons, you can run your custom program manually as described below.
 
