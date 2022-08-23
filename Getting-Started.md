@@ -12,6 +12,5 @@ Please follow in order these pages to get started:
 1. [Required equipment & compatibility](https://github.com/p4lang/p4pi/wiki/Required-Equipment)
 2. [Installation](https://github.com/p4lang/p4pi/wiki/Installing-P4Pi)
 3. [Configuration](https://github.com/p4lang/p4pi/wiki/P4Pi-Configuration)
-4. [Updates](https://github.com/p4lang/p4pi/wiki/P4Pi-Updates)
-5. [P4 Compilers and Targets](https://github.com/p4lang/p4pi/wiki/Start-a-new-project-on-P4Pi)
-6. [Available Resources](https://github.com/p4lang/p4pi/wiki/Available-Resources)
+4. [P4 Compilers and Targets](https://github.com/p4lang/p4pi/wiki/Start-a-new-project-on-P4Pi)
+5. [Available Resources](https://github.com/p4lang/p4pi/wiki/Available-Resources)
