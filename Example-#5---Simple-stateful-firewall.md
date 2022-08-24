@@ -4,7 +4,7 @@ This example shows how P4Pi can be used as a simple stateful firewall, that clas
 
 To this end, the example requires only one table, which we call check_ports. Check_ports table is responsible for deciding which ports to identify as internal and which ones are external.
 
-The source code of the example is available under [P4Pi examples](https://github.com/p4lang/p4pi/blob/master/docs/examples/t4p4s/stateful-firewall/stateful-firewall.p4).
+The source code of the example is available under [P4Pi examples](https://github.com/p4lang/p4pi/blob/master/docs/examples/t4p4s/stateful_firewall/stateful_firewall.p4).
 
 ## How it works
 
@@ -28,7 +28,7 @@ Connect your laptop to the wireless access point called "p4pi". After that your 
 ### Step 2 - Run the example
 
 ```bash
-echo 'stateful-firewall' > /root/t4p4s-switch
+echo 'stateful_firewall' > /root/t4p4s-switch
 systemctl restart t4p4s.service
 ```
 
@@ -55,7 +55,7 @@ Nothing will happen because the traffic is filtered.
 The next step is to launch P4Runtime shell, that is used to fill the table. In the SSH terminal run:
 
 ```bash
-t4p4s-p4rtshell stateful-firewall
+t4p4s-p4rtshell stateful_firewall
 ```
 
 In this example, port 0 represents the WLAN interface while port 1 is the bridge br1.
@@ -117,7 +117,7 @@ sudo ip netns exec gigport iperf -c xyz -t 60 -i 1 # Where xyz is your IP addres
 The following figure depicts another setup where P4Pi node acts as a low level relay or proxy between your laptop and your home router (or a private network) connected to the 1GE wired Ethernet port.
 
 <p align="center">
-  <img alt="Low level gateway mode of P4Pi" width="900px" src="../../images/l2switch_setupB.png">
+  <img alt="Low level gateway mode of P4Pi" width="900px" src="https://github.com/p4lang/p4pi/blob/master/docs/images/l2switch_setupB.png">
 </p>
 
 ### Step 1 - Connect to P4Pi
@@ -129,7 +129,7 @@ Connect to the p4pi wireless access point and open an SSH to the management IP (
 We first launch the stateful firewall program. In the SSH terminal:
 
 ```bash
-echo 'stateful-firewall' > /root/t4p4s-switch
+echo 'stateful_firewall' > /root/t4p4s-switch
 systemctl restart t4p4s.service
 ```
 
