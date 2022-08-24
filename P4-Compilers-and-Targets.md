@@ -28,7 +28,7 @@ Where `l2switch` is name of the P4 example. The BMv2 systemd service runs the `b
 The [Data Plane Development Kit (DPDK)](https://www.dpdk.org/) is a widely used *kernel bypass* framework for high-speed packet processing. There are currently two compiler implementations for P4: [T4P4S](https://github.com/p4elte/t4p4s) and [`p4c-dpdk`](https://github.com/p4lang/p4c/tree/main/backends/dpdk). T4P4S is leveraging the front-end of p4c to generate an intermediate representation of a P4 program. It implements core and hardware abstraction layers responsible for target-independent and target-dependent optimizations respectively. It currently supports [`v1model`](https://github.com/p4lang/p4c/blob/main/p4include/v1model.p4) and [`PSA`](https://github.com/p4lang/p4c/blob/063bf646beeccc4ae1d185ebd64471e23613786b/p4include/dpdk/psa.p4) architectures, and provides a [P4Runtime](https://github.com/P4ELTE/P4Runtime_GRPCPP) control-plane.
 
 ### T4P4S examples
-P4Pi includes a number of P4 examples out-of-the-box stored in the `/root/bmv2/examples` folder. You can run an existing P4 example program through ssh as follows (assuming that T4P4S service is enabled):
+P4Pi includes a number of P4 examples out-of-the-box stored in the `/root/t4p4s/examples/p4dege` folder. You can run an existing P4 example program through ssh as follows (assuming that T4P4S service is enabled):
 
 ```console
 sudo -i
