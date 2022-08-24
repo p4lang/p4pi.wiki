@@ -2,7 +2,7 @@
 
 This example shows how P4Pi can be used as a simple stateless firewall or a traffic filter.
 
-The source code of the example is available under [P4Pi examples](https://github.com/p4lang/p4pi/blob/master/examples/t4p4s/traffic-filter/firewall.p4).
+The source code of the example is available under [P4Pi examples](https://github.com/p4lang/p4pi/blob/master/examples/t4p4s/traffic_filter/trafic_filter.p4).
 
 ## How it works
 
@@ -36,7 +36,7 @@ Connect your laptop to the wireless access point called "p4pi". After that your 
 ### Step 2 - Run the example
 
 ```bash
-echo 'firewall' > /root/t4p4s-switch
+echo 'traffic_filter' > /root/t4p4s-switch
 sudo systemctl restart t4p4s.service
 ```
 
@@ -66,7 +66,7 @@ You can also test UDP traffic with iperf, or use netcat for both cases.
 The next step is to launch P4Runtime shell, that is used to insert blocklist rules. In the SSH terminal run:
 
 ```bash
-t4p4s-p4rtshell firewall
+t4p4s-p4rtshell traffic_filter
 ```
 
 Insert a rule to block all TCP traffic
@@ -132,7 +132,7 @@ Connect to the p4pi wireless access point and open an SSH to the management IP (
 We first launch the traffic filter program. In the SSH terminal:
 
 ```bash
-echo 'firewall' > /root/t4p4s-switch
+echo 'traffic_filter' > /root/t4p4s-switch
 sudo systemctl restart t4p4s.service
 ```
 
@@ -145,7 +145,7 @@ Internet access should work properly on your laptop.
 The next step is to launch P4Runtime shell, that is used to create rules. In the SSH terminal run:
 
 ```bash
-t4p4s-p4rtshell firewall
+t4p4s-p4rtshell traffic_filter
 ```
 
 Try to block HTTP traffic
