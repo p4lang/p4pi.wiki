@@ -16,10 +16,7 @@
     * [Simple stateful firewall](https://github.com/p4lang/p4pi/wiki/Example-%235---Simple-stateful-firewall)
   * Bmv2
     * [Simple L2 Switch](https://github.com/p4lang/p4pi/wiki/Example-%231---Simple-L2-switch-with-Bmv2-target)
-  * Bmv2 (Manual execution)
-    * [Simple L3 Forwarding](https://github.com/p4lang/p4pi/wiki/Example-%231-Simple-L3-forwarding-(Bmv2))
-    * [Calculator](https://github.com/p4lang/p4pi/wiki/Example-%232-Calculator-(Bmv2))
-
+  
 * [Start a new P4 project on P4Pi](https://github.com/p4lang/p4pi/wiki/Start-a-new-project-on-P4Pi)
   * T4P4S
     * [Creating a new T4P4S project on P4Pi](https://github.com/p4lang/p4pi/wiki/Creating-a-new-T4P4S-project-on-P4Pi)
@@ -32,3 +29,7 @@
 
 * [Building an Internet Router](https://github.com/p4lang/p4pi/wiki/Building-an-Internet-Router-with-P4Pi)
     * [Pee-Wee OSPF (PWOSPF) Protocol Details](https://github.com/p4lang/p4pi/wiki/PWOSPF)
+
+* Bmv2 Exercises
+    * [Simple L3 Forwarding](https://github.com/p4lang/p4pi/wiki/Example-%231-Simple-L3-forwarding-(Bmv2))
+    * [Calculator](https://github.com/p4lang/p4pi/wiki/Example-%232-Calculator-(Bmv2))
