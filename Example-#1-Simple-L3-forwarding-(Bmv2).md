@@ -1,4 +1,4 @@
-Source code: [Simple L3 forwarding](https://github.com/p4lang/p4pi/tree/master/examples/bmv2/l3forwarding)
+Source code: [Simple L3 forwarding](https://github.com/p4lang/p4pi/tree/master/exercises/bmv2/l3forwarding)
 
 Before starting
 =========
@@ -12,7 +12,7 @@ In this example, you will develop a P4 program that implements basic forwarding 
 2. Decrement the time-to-live (TTL) in the IP header.
 3. Forward the packet out the appropriate port.
 
-Your switch will have a single table, which the control plane will populate with static rules. Each rule will map an IP address to the MAC address and output port for the next hop. The repository contains a skeleton P4 program, [basic.p4](https://github.com/p4lang/p4pi/blob/master/examples/bmv2/l3forwarding/basic.p4), which initially drops all packets. It also contains key pieces of logic replaced by TODO comments. Your assignment is to extend this skeleton program to properly forward IPv4 packets, replacing each TODO with logic implementing the missing piece. We have already defined the control plane rules, so you only need to implement the data plane logic of your P4 program. TheP4 program will be written for the v1model architecture implemented on P4.org’s Bmv2 software switch.
+Your switch will have a single table, which the control plane will populate with static rules. Each rule will map an IP address to the MAC address and output port for the next hop. The repository contains a skeleton P4 program, [basic.p4](https://github.com/p4lang/p4pi/tree/master/exercises/bmv2/l3forwarding/basic.p4), which initially drops all packets. It also contains key pieces of logic replaced by TODO comments. Your assignment is to extend this skeleton program to properly forward IPv4 packets, replacing each TODO with logic implementing the missing piece. We have already defined the control plane rules, so you only need to implement the data plane logic of your P4 program. TheP4 program will be written for the v1model architecture implemented on P4.org’s Bmv2 software switch.
 
 
 
