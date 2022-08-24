@@ -9,13 +9,19 @@
 
 * [Running P4 examples on P4Pi](https://github.com/p4lang/p4pi/wiki/Running-P4-examples-on-P4Pi)
   * T4P4S
+    * [Enabling T4P4S backend](https://github.com/p4lang/p4pi/wiki/Enabling-T4P4S)
     * [Simple L2 Switch](https://github.com/p4lang/p4pi/wiki/Example-%231---Simple-L2-switch-(default-program))
     * [ARP and ICMP responder](https://github.com/p4lang/p4pi/wiki/Example-%232---ARP-and-ICMP-responder)
     * [Calculator](https://github.com/p4lang/p4pi/wiki/Example-%233---Calculator)
     * [Traffic filter](https://github.com/p4lang/p4pi/wiki/Example-%234---Traffic-filter)
     * [Simple stateful firewall](https://github.com/p4lang/p4pi/wiki/Example-%235---Simple-stateful-firewall)
   * Bmv2
+    * [Enabling Bmv2 backend](https://github.com/p4lang/p4pi/wiki/Enabling-Bmv2)
     * [Simple L2 Switch](https://github.com/p4lang/p4pi/wiki/Example-%231---Simple-L2-switch-with-Bmv2-target)
+    * [ARP and ICMP responder](https://github.com/p4lang/p4pi/wiki/Example-%232---ARP-and-ICMP-responder-with-Bmv2-target)
+    * [Calculator](https://github.com/p4lang/p4pi/wiki/Example-%233---Calculator-with-Bmv2-target)
+    * [Traffic filter](https://github.com/p4lang/p4pi/wiki/Example-%234---Traffic-filter-with-Bmv2-target)
+    * [Simple stateful firewall](https://github.com/p4lang/p4pi/wiki/Example-%235---Simple-stateful-firewall-with-Bmv2-target)
   
 * [Start a new P4 project on P4Pi](https://github.com/p4lang/p4pi/wiki/Start-a-new-project-on-P4Pi)
   * T4P4S
