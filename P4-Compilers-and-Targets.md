@@ -48,4 +48,11 @@ systemctl stop t4p4s.service
 systemctl disable t4p4s.service
 systemctl enable bmv2.service
 ```
+
 Switching from BMv2 to T4P4S can be done similarly.
+```console
+systemctl stop bmv2.service
+systemctl disable bmv2.service
+systemctl enable t4p4s.service
+```
+
