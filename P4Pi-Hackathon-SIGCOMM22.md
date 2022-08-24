@@ -73,12 +73,12 @@ Some proposed project ideas (contact us to suggest more!):
 | Track           | Topic             |
 |-----------------|------------------|
 | Contributors    | Network configuration        |
-| Contributors    | T4P4S enhancements        |
+| Contributors    | P4Pi platform enhancements (e.g., enable table manipulation via the web interface)        |
 | Contributors / Hackers         | Port P4 examples to P4Pi |
 | Educators       | Teaching enhancements    |
 | Hackers | P4-based games (e.g., Tic-tac, Wordle) |
 | Hackers | Network monitoring |
-| Hackers | IoT use cases |
+| Hackers | IoT use cases (we have a box with light sensor and an acuator with leds) |
 |   ... | ...|
 
    
