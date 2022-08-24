@@ -84,7 +84,7 @@ Connect to p4pi wireless access point and open an SSH to the management IP (192.
 The following script should be executed to turn your P4Pi node into gateway mode:
 
 ```bash
-sudo /root/setup_eth_wlan_bridge.sh
+sudo /root/t4p4s/setup_eth_wlan_bridge.sh
 ```
 
 This script will create the settings shown in the previous figure: setup bridge br2 and connect port 1 of T4P4S switch to the 1GE wired interface and configure new management IPs. The possible management IPs through which you can access the P4Pi node (incl. SSH, web interface, etc.) are reported by the script like this example output:
