@@ -63,7 +63,7 @@ The result can be seen in the last line while additional status messages are als
 
 Note that `send.py` and `receive.py` require the [scapy](https://pypi.org/project/scapy/) dependency to be installed.
 
-## Running the test script on a laptop with Windows OS
+### Running the test script on a laptop with Windows OS
 
 The easiest way is to use an Anaconda installation with Python 3: [Installing on Windows](https://docs.anaconda.com/anaconda/install/windows/). The dependencies can be installed inside an Anaconda Prompt:
 
