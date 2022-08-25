@@ -31,7 +31,7 @@ echo 'myprog' > /root/t4p4s-switch
 systemctl restart t4p4s.service
 ``` 
 
-## Step 5 - Running P4Runtime shell for your program
+## Step 4 - Running P4Runtime shell for your program
 Similarly to other examples, you can use the same script to launch the P4 Runtime shell:
 ```bash
 sudo t4p4s-p4rtshell myprog
