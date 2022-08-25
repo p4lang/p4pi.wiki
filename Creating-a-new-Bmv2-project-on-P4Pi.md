@@ -58,17 +58,18 @@ sudo simple_switch_grpc -i 0@veth0 -i 1@veth1 /root/bmv2/bin/myprog.json -- --gr
 
 # Manual execution of your program with verbose output
 ```
-sudo simple_switch --log-console -i 0@eth0 basic.json &
+sudo simple_switch_grpc -i 0@veth0 -i 1@veth1 /root/bmv2/bin/myprog.json --log-console -- --grpc-server-addr 127.0.0.1:50051
 ```
+
 # Debugging P4 switch program with gdb
 ```
-sudo simple_switch --debugger -i 0@eth0 basic.json &
+sudo simple_switch_grpc -i 0@veth0 -i 1@veth1 /root/bmv2/bin/myprog.json --debugger -- --grpc-server-addr 127.0.0.1:50051
 ``` 
-Please copy the newest version of [p4dbg.py](https://raw.githubusercontent.com/p4lang/behavioral-model/main/tools/p4dbg.py) to /usr/lib/python3/dist-packages/p4dbg.py
+or alternatively you can add the argument '--debugger' to the appropriate line in script '/usr/bin/bmv2-start'. Then the switch will be launched in debug mode by restarting bmv2.service.
 
-Start the debug mode:
+Connect the debugger to the switch:
 ```
-bm_p4dbg
+sudo python /usr/lib/python3/dist-packages/p4dbg.py
 ```
 
 
