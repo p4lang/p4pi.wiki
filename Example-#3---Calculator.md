@@ -34,7 +34,7 @@ root@p4pi:~# systemctl restart t4p4s.service
 You can run the code on your laptop connected to P4Pi as follows:
 
 ```bash
-sudo python3 receiver.py
+sudo python3 receive.py
 ```
 
 The receiver script filters packets with Ethernet type `0x1234` and shows their content.
