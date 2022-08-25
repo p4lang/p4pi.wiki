@@ -25,6 +25,11 @@ You can stop any currently running P4 program by simply stopping the T4P4S servi
 systemctl stop t4p4s.service
 ```
 
+### Customizing the parameters of T4P4S
+
+The related service runs the `/usr/bin/t4p4s-start` script. If you needed different configuration settings, you could modify this script.
+
+
 ## Additional tools
 
 P4Pi comes with a preinstalled [`P4Runtime Shell`](https://github.com/p4lang/p4runtime-shell) (`p4rtshell`) which can be used to leverage the P4Runtime API through port 50051. To make its usage easier, we have created a helper script that fills the required parameters and connect to the target switch. Our helper script can be invoked like follows:
@@ -34,7 +39,3 @@ t4p4s-p4rtshell l2switch
 ```
 
 The above command hands the .p4info and .json files of the P4 project provided as a cmdline argument (`l2switch` in this case).
-
-## Customizing the parameters of T4P4S
-
-The related service runs the `/usr/bin/t4p4s-start` script. If you needed different configuration settings, you could modify this script.
