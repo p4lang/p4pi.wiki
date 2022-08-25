@@ -7,7 +7,7 @@
 ### Option 1: Using Raspberry Pi Imager (Recommended)
 1. Download the most recent P4Pi image from the P4Pi repository. 
 
-[The latest release is available here](https://drive.google.com/file/d/1GEw3FNqNdr5E3BuBLIs3PvqAQO_TMYCt/view?usp=sharing).
+[The latest release is available here](https://github.com/p4lang/p4pi/releases/tag/sigcomm2022). (Download the p4pi-image-...-lite.zip file from the list of assets.)
 
 While released images are recommended, [recent development images are available here](https://github.com/p4lang/p4pi/actions). Choose the most recent workflow run, and download its artifact (bottom of the page). Note that after some time development images become unavailable.
 
