@@ -39,3 +39,5 @@
 * Bmv2 Exercises
     * [Simple L3 Forwarding](https://github.com/p4lang/p4pi/wiki/Example-%231-Simple-L3-forwarding-(Bmv2))
     * [Calculator](https://github.com/p4lang/p4pi/wiki/Example-%232-Calculator-(Bmv2))
+
+* [P4Pi Hackathon @ SIGCOMMM 2022](https://github.com/p4lang/p4pi/wiki/P4Pi-Hackathon-SIGCOMM22)
