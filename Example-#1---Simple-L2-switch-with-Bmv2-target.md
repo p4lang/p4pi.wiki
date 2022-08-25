@@ -29,7 +29,7 @@ sudo systemctl restart bmv2.service
 ```
 
 ### Step 2 - Configure multicast group for broadcasting
-In case of Bmv2, broadcasting is implemented with multicasting the packet to all the ports. It can be confiured with command 'simple_switch_CLI' via ssh or the terminal on the web interface. In the P4 program multicast group 1 is used as broadcasting group that can be configured with the following lines in the shell:
+In case of Bmv2, broadcasting is implemented with multicasting the packet to all the ports. It can be confiured with command `simple_switch_CLI` (not `bmv2-p4rtshell` in this example) via ssh or the terminal on the web interface. In the P4 program multicast group 1 is used as broadcasting group that can be configured with the following lines in the shell:
 
 ```
 mc_mgrp_create 1
