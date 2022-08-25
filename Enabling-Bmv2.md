@@ -12,7 +12,7 @@ systemctl enable bmv2.service
 
 These commands first stop T4P4S, then disable the related service to prevent any conflicts with Bmv2. Finally, the Bmv2 service is enabled.
 
-After that, you can run examples with Bmv2 via the bm2.service.
+After that, you can run examples with Bmv2 via the bmv2.service.
 For example, l2switch example program (in folder "/root/bmv2/examples/l2switch") can be launched with two commands:
 ```console
 echo "l2switch" > /root/t4p4s-switch
