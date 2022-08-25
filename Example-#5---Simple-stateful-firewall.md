@@ -39,7 +39,7 @@ If the `check_ports` table is not filled up, every port is recognized as externa
 Start an iperf server on P4Pi in the network namespace gigport:
 
 ```bash
-sudo ip netns exec gigport iperf -s 192.168.4.150
+sudo ip netns exec gigport iperf -s -B 192.168.4.150
 ```
 
 And try to connect to it from your laptop with the iperf client:
@@ -86,7 +86,7 @@ With the setup described above, now we should be able to establish TCP connectio
 For example, start an iperf server through the  P4Pi's SSH connection in the network namespace gigport:
 
 ```
-sudo ip netns exec gigport iperf -s 192.168.4.150
+sudo ip netns exec gigport iperf -s -B 192.168.4.150
 ```
 
 And connect to it from your laptop:
@@ -103,7 +103,7 @@ On your laptop check your IP and start the iperf server:
 ```
 ifconfig wlan0 # Get your IP on Linux
 # ipconfig # Get your IP for Wi-Fi adapter on Windows OS
-iperf -s xyz # Where xyz is your IP address
+iperf -s -B xyz # Where xyz is your IP address
 ```
 
 On the P4Pi run the iperf client in the namespace gigport:
