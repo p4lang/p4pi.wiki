@@ -5,7 +5,7 @@ You can upload your P4 program as a single P4 file via the web interface. If you
 ### T4P4S 
 Assuming that your project is called 'myfirstp4', you first need to create a folder '/root/t4p4s/examples/p4edge/myfirstp4' and copy the files of your P4 program there. The main file should be named as the folder ('myfirstp4.p4' in this case).
 
-Then you need to add a new line to the `/root/t4p4s/p4edge/pi-examples.cfg` configuration file.
+Then you need to add a new line to the `/root/t4p4s/examples/p4edge/pi-examples.cfg` configuration file.
 
 ```
 myfirstp4    arch=dpdk hugepages=1024 model=v1model smem vethmode pieal piports
