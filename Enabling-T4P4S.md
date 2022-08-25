@@ -27,7 +27,7 @@ systemctl stop t4p4s.service
 
 ## Additional tools
 
-P4Pi comes with a preinstalled P4Runtime Shell (p4rtshell) which can be used to leverage the P4Runtime API through port 50051. To make its usage easier, we have created a helper script that fills the required parameters and connect to the target switch. Our helper script can be invoked like follows:
+P4Pi comes with a preinstalled [`P4Runtime Shell`](https://github.com/p4lang/p4runtime-shell) (`p4rtshell`) which can be used to leverage the P4Runtime API through port 50051. To make its usage easier, we have created a helper script that fills the required parameters and connect to the target switch. Our helper script can be invoked like follows:
 
 ```console
 t4p4s-p4rtshell l2switch
