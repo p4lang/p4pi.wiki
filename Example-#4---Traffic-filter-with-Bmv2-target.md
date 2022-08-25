@@ -48,7 +48,7 @@ You can check it by running the following commands.
 Start an iperf server inside the gigport network namespace:
 
 ```bash
-sudo ip netns exec gigport iperf -s 192.168.4.150
+sudo ip netns exec gigport iperf -s -B 192.168.4.150
 ```
 
 And try to connect to it from your laptop.
@@ -80,7 +80,7 @@ te.insert
 P4Pi
 
 ```bash
-sudo ip netns exec gigport iperf -s 192.168.4.150
+sudo ip netns exec gigport iperf -s -B 192.168.4.150
 ```
 
 And connect to it from your laptop.
@@ -94,7 +94,7 @@ Because TCP flows are blocked, it will not connect.
 Let's check that UDP still works.
 
 ```bash
-sudo ip netns exec gigport iperf -s 192.168.4.150 -u -p 5003
+sudo ip netns exec gigport iperf -s -B 192.168.4.150 -u -p 5003
 ```
 
 And connect to it from your laptop.
