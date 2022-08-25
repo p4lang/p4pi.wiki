@@ -1,8 +1,8 @@
 # Example #1 - Simple L2 Switch
 
-This example describes the default P4 program running on P4Pi with T4P4S. It implements two core functionalities of a simple L2 switch: 1) MAC learning (control plane support is needed) and 2) forwarding of Ethernet frames.
+This page describes the default P4 program running on P4Pi with T4P4S. The program implements two core functionalities of a simple L2 switch: 1) MAC learning (control plane support is needed) and 2) forwarding of Ethernet frames.
 
-To this end, it consists of two tables: `smac` and `dmac`. Table `smac` stores the source MAC addresses learned by the switch and sends digest messages to the control plane for each unseen source MAC. Table `dmac` is used for forwarding Ethernet frames toward the proper direction (egress port) or applies broadcasting (Note: broadcasting in T4P4S is implemented by setting the egress port to 100). As an extension, packet dropping is also allowed in both tables, so that MAC-based filtering would also be possible.
+To this end, the P4 program mainly consists of two tables: `smac` and `dmac`. The table `smac` stores the source MAC addresses learned by the switch and sends digest messages to the control plane for each unseen source MAC. The table `dmac` is used for forwarding Ethernet frames toward the proper output port or applies broadcasting (Note: broadcasting in T4P4S is implemented by setting the `egress_port` target's metadata to 100). As an extension, packet dropping is also implemented in both tables, so that MAC-based filtering would also be possible.
 
 P4 source code: [l2switch.p4](https://github.com/p4lang/p4pi/blob/master/examples/t4p4s/l2switch/l2switch.p4).
 
@@ -12,30 +12,30 @@ The following figure depicts the setup used in this example:
 
 ![Default settings of P4Pi](https://github.com/p4lang/p4pi/blob/master/docs/images/l2switch_setupA.png)
 
-P4Pi runs a DHCP daemon (dnsmasq) to assign IP addresses to devices connected through WiFi. The generated T4P4S switch interconnects the wireless interface wlan0 and the linux bridge br1. However, the 1GE Ethernet port eth0 is not used in this example. The default management IP address is assigned to br0. Through this IP address the P4Pi node is accessible (e.g., via the web interface or SSH).
+P4Pi runs a DHCP daemon (dnsmasq) to assign IP addresses to devices connected through WiFi. The generated T4P4S switch interconnects the wireless interface _wlan0_ and the linux bridge _br1_. The default management IP address is assigned to _br0_ through which the P4Pi node is accessible via the web interface or via SSH. The 1GE Ethernet port _eth0_ is not used in this example. 
 
 ### Step 1 - Connecting to P4Pi Access Point
 
-Connect your laptop to the wireless access point called "p4pi". After that your laptop will get an IP address assigned by the DHCP service (from the default address pool 192.168.4.0/24).
+Connecting to the wireless access point called "p4pi", your laptop will get an IP address assigned by the DHCP service (from the default address pool 192.168.4.0/24).
 
 ### Step 2 - Test with the ping tool
 
-After connecting to the access point, you should be able to ping the IP assigned to br1 (br1 is inside netns gigport) from your laptop.
+After connecting to the WiFi access point, you should be able to ping the IP assigned to _br1_ (_br1_ is inside netns gigport) from your laptop.
 
 ```bash
 ping 192.168.4.150
 ```
 
-ICMP Echo requests go through the T4P4S switch and terminate at br1, while Echo replies follow the opposite way back to your laptop.
+ICMP Echo requests go through the T4P4S switch and terminate at _br1_, while Echo replies follow the opposite way back to your laptop.
 
 ### Step 3 - Test with blocking ICMP replies
 
 The L2 switch program broadcasts all the incoming packets.
 
 In our simple setup, it only relays packets between the two ports of T4P4S switch.
-In this scenario, we simply add a table entry to table `smac` to drop packets coming from br1 and see what happens with ICMP Echo replies.
+In this scenario, we simply add a table entry to table `smac` to drop packets coming from _br1_ and see what happens with ICMP Echo replies.
 
-We first check the MAC address of br1. To this end, add the following command in the SSH terminal:
+We first check the MAC address of _br1_. To this end, add the following command in the SSH terminal:
 
 ```bash
 sudo ip netns exec gigport ip addr show dev br1 | grep ether
@@ -57,13 +57,13 @@ te.match["hdr.ethernet.srcAddr"] = "<mac address>"
 te.insert
 ```
 
-As you can see this setup will drop all packets where the Ethernet source MAC is <mac address>. Replacing this with the MAC of br1, the ICMP Echo replies will be dropped. The P4Runtime shell can be left by the 'exit' command. In the SSH terminal, we can easily check what happens:
+As you can see this setup will drop all packets where the Ethernet source MAC is <mac address>. Replacing this with the MAC of _br1_, the ICMP Echo replies will be dropped. The P4Runtime shell can be left by the 'exit' command. In the SSH terminal, we can easily check what happens:
 
 ```bash
 sudo ip netns exec gigport tcpdump -i br1 icmp
 ```
 
-One can see that all the ICMP Echo requests arrive and replies are generated as previously, but they do not return back to the laptop. Running tcpdump on interface br0, we can see that the replies have gone, being removed by the T4P4S switch.
+One can see that all the ICMP Echo requests arrive and replies are generated as previously, but they do not return back to the laptop. Running tcpdump on interface _br0_, we can see that the replies have gone, being removed by the T4P4S switch.
 
 ```bash
 sudo tcpdump -i br0 icmp
