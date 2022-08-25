@@ -31,7 +31,7 @@ root@p4pi:~# systemctl restart bmv2.service
 
 ### Step 3 - Start traffic receiver
 
-You can run the code on your laptop connected to P4Pi as follows:
+You can run the code on your laptop (not on Raspberry Pi) connected to P4Pi as follows:
 
 ```bash
 sudo python3 receive.py
@@ -42,7 +42,7 @@ The script prints both packets that have been send as well as received.
 
 ### Step 4 - Send test traffic
 
-This script provides a new prompt for typing basic expressions. If no expression has been entered, `1 + 2` will be used. After parsing the entered expression, it creates a packet with the corresponding operator and operands. Then it sends the packet on the wireless interface.
+This script provides a new prompt for typing basic expressions. You need to run this script on your laptop as well. The packets will be sent to the Raspberry Pi and then come back to the laptop because broadcast is configured in the Raspberry Pi by default. If no expression has been entered, `1 + 2` will be used. After parsing the entered expression, it creates a packet with the corresponding operator and operands. Then it sends the packet on the wireless interface.
 
 ```console
 sudo python3 send.py
