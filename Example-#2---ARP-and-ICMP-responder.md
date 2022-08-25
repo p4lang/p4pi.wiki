@@ -44,7 +44,7 @@ t4p4s-p4rtshell arp_icmp
 3. Start sending test traffic to an unused IP address with the same prefix as the one of DHCP IP pool from your laptop. For example, you can use ping tool on your laptop:
 
 ```bash
-ping -n 100 192.168.4.153
+ping -c 10 192.168.4.153
 ```
 
 Ping reports that the destination is unreachable in the network, since there are no replies for the ARP requests.
