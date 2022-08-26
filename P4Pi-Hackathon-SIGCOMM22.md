@@ -19,7 +19,7 @@ The room is Graanbeurszaal.
 
 | Time  CET       | Session         | 
 |-------------------:|-----------------|
-| 13:30 - 13:45        | *Introduction*  |
+| 13:30 - 13:45        | *Introduction* - ([slides1](https://github.com/p4lang/p4pi/files/9432207/P4Pi_SIGCOMM22-IntroSlides.pdf), [slides2](https://github.com/p4lang/p4pi/files/9432208/P4Pi_SIGCOMM2022-Getting-started-with-P4Pi.pdf)) |
 | 13:45 - 14:00        | *Projects brainstorming and forming groups*     | 
 | 14:00 - 17:00        | **Hacking!**    |               
 | 17:00 - 17:45        | *Project presentations*    |          
